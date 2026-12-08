@@ -3,25 +3,22 @@
   "stocks": [
     {
       "id": "友威科",
-      "code": "3580",
+      "code": "友威科",
       "name": "友威科",
-      "legalName": "友威科技股份有限公司",
-      "marketTitle": "31",
-      "lastCheckedAt": "2026-12-08T10:53:58+08:00",
-      "lastStatus": "pending",
-      "lastMessage": "查無相符資料",
+      "legalName": "",
+      "marketTitle": "",
+      "lastCheckedAt": "2026-12-08T16:34:14+08:00",
+      "lastStatus": "error",
+      "lastMessage": "fetch failed",
       "revenue": {
-        "sourceName": "公開資訊觀測站",
-        "sourceUrl": "https://mops.twse.com.tw/mops/#/web/t05st10_ifrs",
-        "sourceApi": "https://mops.twse.com.tw/mops/api/t05st10_ifrs",
+        "status": "error",
+        "verified": false,
         "targetYymm": "11511",
         "targetLabel": "2026 年 11 月",
-        "checkedAt": "2026-12-08T10:53:58+08:00",
-        "officialDatetime": null,
-        "message": "查無相符資料",
-        "status": "pending",
-        "verified": false,
-        "reason": "查無相符資料"
+        "checkedAt": "2026-12-08T16:34:14+08:00",
+        "reason": "fetch failed",
+        "sourceName": "公開資訊觀測站",
+        "sourceUrl": "https://mops.twse.com.tw/mops/#/web/t05st10_ifrs"
       }
     },
     {
@@ -30,7 +27,7 @@
       "name": "德微",
       "legalName": "德微科技股份有限公司",
       "marketTitle": "24",
-      "lastCheckedAt": "2026-12-08T10:53:59+08:00",
+      "lastCheckedAt": "2026-12-08T16:34:18+08:00",
       "lastStatus": "updated",
       "lastMessage": "查詢成功",
       "revenue": {
@@ -39,8 +36,8 @@
         "sourceApi": "https://mops.twse.com.tw/mops/api/t05st10_ifrs",
         "targetYymm": "11511",
         "targetLabel": "2026 年 11 月",
-        "checkedAt": "2026-12-08T10:53:59+08:00",
-        "officialDatetime": "115/12/08 10:53:59",
+        "checkedAt": "2026-12-08T16:34:18+08:00",
+        "officialDatetime": "115/12/08 16:34:17",
         "message": "查詢成功",
         "status": "updated",
         "verified": true,
@@ -107,7 +104,7 @@
       "name": "樺漢",
       "legalName": "樺漢科技股份有限公司",
       "marketTitle": "25",
-      "lastCheckedAt": "2026-12-08T10:53:59+08:00",
+      "lastCheckedAt": "2026-12-08T16:34:21+08:00",
       "lastStatus": "updated",
       "lastMessage": "查詢成功",
       "revenue": {
@@ -116,8 +113,8 @@
         "sourceApi": "https://mops.twse.com.tw/mops/api/t05st10_ifrs",
         "targetYymm": "11511",
         "targetLabel": "2026 年 11 月",
-        "checkedAt": "2026-12-08T10:53:59+08:00",
-        "officialDatetime": "115/12/08 10:53:59",
+        "checkedAt": "2026-12-08T16:34:21+08:00",
+        "officialDatetime": "115/12/08 16:34:19",
         "message": "查詢成功",
         "status": "updated",
         "verified": true,
@@ -184,7 +181,7 @@
       "name": "瑞祺電通",
       "legalName": "瑞祺電通股份有限公司",
       "marketTitle": "27",
-      "lastCheckedAt": "2026-12-08T10:53:59+08:00",
+      "lastCheckedAt": "2026-12-08T16:34:22+08:00",
       "lastStatus": "updated",
       "lastMessage": "查詢成功",
       "revenue": {
@@ -193,8 +190,8 @@
         "sourceApi": "https://mops.twse.com.tw/mops/api/t05st10_ifrs",
         "targetYymm": "11511",
         "targetLabel": "2026 年 11 月",
-        "checkedAt": "2026-12-08T10:53:59+08:00",
-        "officialDatetime": "115/12/08 10:53:59",
+        "checkedAt": "2026-12-08T16:34:22+08:00",
+        "officialDatetime": "115/12/08 16:34:21",
         "message": "查詢成功",
         "status": "updated",
         "verified": true,
@@ -261,7 +258,7 @@
       "name": "昇貿",
       "legalName": "昇貿科技股份有限公司",
       "marketTitle": "31",
-      "lastCheckedAt": "2026-12-08T10:53:59+08:00",
+      "lastCheckedAt": "2026-12-08T16:34:23+08:00",
       "lastStatus": "updated",
       "lastMessage": "查詢成功",
       "revenue": {
@@ -270,8 +267,8 @@
         "sourceApi": "https://mops.twse.com.tw/mops/api/t05st10_ifrs",
         "targetYymm": "11511",
         "targetLabel": "2026 年 11 月",
-        "checkedAt": "2026-12-08T10:53:59+08:00",
-        "officialDatetime": "115/12/08 10:53:59",
+        "checkedAt": "2026-12-08T16:34:23+08:00",
+        "officialDatetime": "115/12/08 16:34:22",
         "message": "查詢成功",
         "status": "updated",
         "verified": true,
@@ -338,7 +335,7 @@
       "name": "慶康科技",
       "legalName": "慶康科技股份有限公司",
       "marketTitle": "24",
-      "lastCheckedAt": "2026-12-08T10:53:59+08:00",
+      "lastCheckedAt": "2026-12-08T16:34:24+08:00",
       "lastStatus": "updated",
       "lastMessage": "查詢成功",
       "revenue": {
@@ -347,8 +344,8 @@
         "sourceApi": "https://mops.twse.com.tw/mops/api/t05st10_ifrs",
         "targetYymm": "11511",
         "targetLabel": "2026 年 11 月",
-        "checkedAt": "2026-12-08T10:53:59+08:00",
-        "officialDatetime": "115/12/08 10:53:59",
+        "checkedAt": "2026-12-08T16:34:24+08:00",
+        "officialDatetime": "115/12/08 16:34:23",
         "message": "查詢成功",
         "status": "updated",
         "verified": true,
@@ -415,7 +412,7 @@
       "name": "世紀鋼",
       "legalName": "世紀鋼鐵結構股份有限公司",
       "marketTitle": "10",
-      "lastCheckedAt": "2026-12-08T10:54:00+08:00",
+      "lastCheckedAt": "2026-12-08T16:34:26+08:00",
       "lastStatus": "updated",
       "lastMessage": "查詢成功",
       "revenue": {
@@ -424,8 +421,8 @@
         "sourceApi": "https://mops.twse.com.tw/mops/api/t05st10_ifrs",
         "targetYymm": "11511",
         "targetLabel": "2026 年 11 月",
-        "checkedAt": "2026-12-08T10:54:00+08:00",
-        "officialDatetime": "115/12/08 10:54:00",
+        "checkedAt": "2026-12-08T16:34:26+08:00",
+        "officialDatetime": "115/12/08 16:34:24",
         "message": "查詢成功",
         "status": "updated",
         "verified": true,
@@ -492,7 +489,7 @@
       "name": "騰輝電子-KY",
       "legalName": "騰輝電子國際集團股份有限公司",
       "marketTitle": "28",
-      "lastCheckedAt": "2026-12-08T10:54:00+08:00",
+      "lastCheckedAt": "2026-12-08T16:34:27+08:00",
       "lastStatus": "updated",
       "lastMessage": "查詢成功",
       "revenue": {
@@ -501,8 +498,8 @@
         "sourceApi": "https://mops.twse.com.tw/mops/api/t05st10_ifrs",
         "targetYymm": "11511",
         "targetLabel": "2026 年 11 月",
-        "checkedAt": "2026-12-08T10:54:00+08:00",
-        "officialDatetime": "115/12/08 10:54:00",
+        "checkedAt": "2026-12-08T16:34:27+08:00",
+        "officialDatetime": "115/12/08 16:34:26",
         "message": "查詢成功",
         "status": "updated",
         "verified": true,
@@ -590,7 +587,7 @@
       "name": "中砂",
       "legalName": "中國砂輪企業股份有限公司",
       "marketTitle": "05",
-      "lastCheckedAt": "2026-12-08T10:54:00+08:00",
+      "lastCheckedAt": "2026-12-08T16:34:29+08:00",
       "lastStatus": "updated",
       "lastMessage": "查詢成功",
       "revenue": {
@@ -599,8 +596,8 @@
         "sourceApi": "https://mops.twse.com.tw/mops/api/t05st10_ifrs",
         "targetYymm": "11511",
         "targetLabel": "2026 年 11 月",
-        "checkedAt": "2026-12-08T10:54:00+08:00",
-        "officialDatetime": "115/12/08 10:54:00",
+        "checkedAt": "2026-12-08T16:34:29+08:00",
+        "officialDatetime": "115/12/08 16:34:27",
         "message": "查詢成功",
         "status": "updated",
         "verified": true,
@@ -667,7 +664,7 @@
       "name": "耀登",
       "legalName": "耀登科技股份有限公司",
       "marketTitle": "27",
-      "lastCheckedAt": "2026-12-08T10:54:00+08:00",
+      "lastCheckedAt": "2026-12-08T16:34:30+08:00",
       "lastStatus": "pending",
       "lastMessage": "查無相符資料",
       "revenue": {
@@ -676,7 +673,7 @@
         "sourceApi": "https://mops.twse.com.tw/mops/api/t05st10_ifrs",
         "targetYymm": "11511",
         "targetLabel": "2026 年 11 月",
-        "checkedAt": "2026-12-08T10:54:00+08:00",
+        "checkedAt": "2026-12-08T16:34:30+08:00",
         "officialDatetime": null,
         "message": "查無相符資料",
         "status": "pending",
@@ -690,7 +687,7 @@
       "name": "晶呈科技",
       "legalName": "晶呈科技股份有限公司",
       "marketTitle": "21",
-      "lastCheckedAt": "2026-12-08T10:54:00+08:00",
+      "lastCheckedAt": "2026-12-08T16:34:30+08:00",
       "lastStatus": "pending",
       "lastMessage": "查無相符資料",
       "revenue": {
@@ -699,7 +696,7 @@
         "sourceApi": "https://mops.twse.com.tw/mops/api/t05st10_ifrs",
         "targetYymm": "11511",
         "targetLabel": "2026 年 11 月",
-        "checkedAt": "2026-12-08T10:54:00+08:00",
+        "checkedAt": "2026-12-08T16:34:30+08:00",
         "officialDatetime": null,
         "message": "查無相符資料",
         "status": "pending",
@@ -713,7 +710,7 @@
       "name": "聖暉*",
       "legalName": "聖暉工程科技股份有限公司",
       "marketTitle": "31",
-      "lastCheckedAt": "2026-12-08T10:54:01+08:00",
+      "lastCheckedAt": "2026-12-08T16:34:31+08:00",
       "lastStatus": "pending",
       "lastMessage": "查無相符資料",
       "revenue": {
@@ -722,7 +719,7 @@
         "sourceApi": "https://mops.twse.com.tw/mops/api/t05st10_ifrs",
         "targetYymm": "11511",
         "targetLabel": "2026 年 11 月",
-        "checkedAt": "2026-12-08T10:54:01+08:00",
+        "checkedAt": "2026-12-08T16:34:31+08:00",
         "officialDatetime": null,
         "message": "查無相符資料",
         "status": "pending",
@@ -736,7 +733,7 @@
       "name": "桓鼎-KY",
       "legalName": "桓鼎股份有限公司",
       "marketTitle": "14",
-      "lastCheckedAt": "2026-12-08T10:54:01+08:00",
+      "lastCheckedAt": "2026-12-08T16:34:31+08:00",
       "lastStatus": "pending",
       "lastMessage": "查無相符資料",
       "revenue": {
@@ -745,7 +742,7 @@
         "sourceApi": "https://mops.twse.com.tw/mops/api/t05st10_ifrs",
         "targetYymm": "11511",
         "targetLabel": "2026 年 11 月",
-        "checkedAt": "2026-12-08T10:54:01+08:00",
+        "checkedAt": "2026-12-08T16:34:31+08:00",
         "officialDatetime": null,
         "message": "查無相符資料",
         "status": "pending",
@@ -759,7 +756,7 @@
       "name": "朋億*",
       "legalName": "朋億股份有限公司",
       "marketTitle": "31",
-      "lastCheckedAt": "2026-12-08T10:54:01+08:00",
+      "lastCheckedAt": "2026-12-08T16:34:32+08:00",
       "lastStatus": "pending",
       "lastMessage": "查無相符資料",
       "revenue": {
@@ -768,7 +765,7 @@
         "sourceApi": "https://mops.twse.com.tw/mops/api/t05st10_ifrs",
         "targetYymm": "11511",
         "targetLabel": "2026 年 11 月",
-        "checkedAt": "2026-12-08T10:54:01+08:00",
+        "checkedAt": "2026-12-08T16:34:32+08:00",
         "officialDatetime": null,
         "message": "查無相符資料",
         "status": "pending",
@@ -782,7 +779,7 @@
       "name": "聯純",
       "legalName": "聯純科技股份有限公司",
       "marketTitle": "35",
-      "lastCheckedAt": "2026-12-08T10:54:01+08:00",
+      "lastCheckedAt": "2026-12-08T16:34:32+08:00",
       "lastStatus": "pending",
       "lastMessage": "查無相符資料",
       "revenue": {
@@ -791,7 +788,7 @@
         "sourceApi": "https://mops.twse.com.tw/mops/api/t05st10_ifrs",
         "targetYymm": "11511",
         "targetLabel": "2026 年 11 月",
-        "checkedAt": "2026-12-08T10:54:01+08:00",
+        "checkedAt": "2026-12-08T16:34:32+08:00",
         "officialDatetime": null,
         "message": "查無相符資料",
         "status": "pending",
@@ -805,21 +802,75 @@
       "name": "藍新資訊",
       "legalName": "藍新資訊股份有限公司",
       "marketTitle": "30",
-      "lastCheckedAt": "2026-12-08T10:54:01+08:00",
-      "lastStatus": "pending",
-      "lastMessage": "查無相符資料",
+      "lastCheckedAt": "2026-12-08T16:34:33+08:00",
+      "lastStatus": "updated",
+      "lastMessage": "查詢成功",
       "revenue": {
         "sourceName": "公開資訊觀測站",
         "sourceUrl": "https://mops.twse.com.tw/mops/#/web/t05st10_ifrs",
         "sourceApi": "https://mops.twse.com.tw/mops/api/t05st10_ifrs",
         "targetYymm": "11511",
         "targetLabel": "2026 年 11 月",
-        "checkedAt": "2026-12-08T10:54:01+08:00",
-        "officialDatetime": null,
-        "message": "查無相符資料",
-        "status": "pending",
-        "verified": false,
-        "reason": "查無相符資料"
+        "checkedAt": "2026-12-08T16:34:33+08:00",
+        "officialDatetime": "115/12/08 16:34:32",
+        "message": "查詢成功",
+        "status": "updated",
+        "verified": true,
+        "reportedYymm": "11511",
+        "companyAbbreviation": "藍新資訊",
+        "marketKindName": "上櫃公司",
+        "values": {
+          "本月": "88,876",
+          "去年同期": "62,680",
+          "增減金額": "26,196",
+          "本月增減金額": "26,196",
+          "增減百分比": "41.79",
+          "本月增減百分比": "41.79",
+          "本年累計": "665,967",
+          "去年累計": "505,160",
+          "累計增減金額": "160,807",
+          "累計增減百分比": "31.83",
+          "備註/營收變化原因說明": ""
+        },
+        "rawData": [
+          [
+            "本月",
+            "88,876"
+          ],
+          [
+            "去年同期",
+            "62,680"
+          ],
+          [
+            "增減金額",
+            "26,196"
+          ],
+          [
+            "增減百分比",
+            "41.79"
+          ],
+          [
+            "本年累計",
+            "665,967"
+          ],
+          [
+            "去年累計",
+            "505,160"
+          ],
+          [
+            "增減金額",
+            "160,807"
+          ],
+          [
+            "增減百分比",
+            "31.83"
+          ],
+          [
+            "備註/營收變化原因說明",
+            ""
+          ]
+        ],
+        "note": " 1.各項增減百分比資訊，如數值逾越999999.99或分母為零（無法計算），則以999999.99表示。\n 2.合併營業收入係將母子公司及各子公司間重複營收部分消除後所得數字。\n 3.自民國95年1月起,金融業之各項營業收入係以淨額申報，其營業收入淨額係指「淨收益」。\n 4.上市櫃公司、興櫃公司、及金管會主管之金融業自民國102年起適用IFRSs；非上市上櫃興櫃之公發公司(含金控子公司為公發公司之非金融業、投控子公司為公發公司者)，自民國104年起適用IFRSs。配合IFRSs實施，營業收入係以合併營業收入申報；無子公司者，則以個別營業收入申報；自願提前適用IFRSs者亦同。\n 5.自民國102年1月起，配合IFRSs實施，金控業之營業收入係以淨額申報，其營業收入淨額係指「淨收益」。\n 6.上市櫃及興櫃公司，本月營收或本年累計營收較去年同期增減變動達50％以上者，需於備註欄位說明增減變動原因。\n"
       }
     },
     {
@@ -828,7 +879,7 @@
       "name": "華勝-KY",
       "legalName": "華勝汽車電子股份有限公司",
       "marketTitle": "12",
-      "lastCheckedAt": "2026-12-08T10:54:01+08:00",
+      "lastCheckedAt": "2026-12-08T16:34:33+08:00",
       "lastStatus": "pending",
       "lastMessage": "查無相符資料",
       "revenue": {
@@ -837,7 +888,7 @@
         "sourceApi": "https://mops.twse.com.tw/mops/api/t05st10_ifrs",
         "targetYymm": "11511",
         "targetLabel": "2026 年 11 月",
-        "checkedAt": "2026-12-08T10:54:01+08:00",
+        "checkedAt": "2026-12-08T16:34:33+08:00",
         "officialDatetime": null,
         "message": "查無相符資料",
         "status": "pending",
@@ -851,7 +902,7 @@
       "name": "樺緯物聯",
       "legalName": "樺緯物聯股份有限公司",
       "marketTitle": "25",
-      "lastCheckedAt": "2026-12-08T10:54:02+08:00",
+      "lastCheckedAt": "2026-12-08T16:34:33+08:00",
       "lastStatus": "updated",
       "lastMessage": "查詢成功",
       "revenue": {
@@ -860,8 +911,8 @@
         "sourceApi": "https://mops.twse.com.tw/mops/api/t05st10_ifrs",
         "targetYymm": "11511",
         "targetLabel": "2026 年 11 月",
-        "checkedAt": "2026-12-08T10:54:02+08:00",
-        "officialDatetime": "115/12/08 10:54:02",
+        "checkedAt": "2026-12-08T16:34:33+08:00",
+        "officialDatetime": "115/12/08 16:34:33",
         "message": "查詢成功",
         "status": "updated",
         "verified": true,
@@ -928,7 +979,7 @@
       "name": "達運光電",
       "legalName": "達運光電股份有限公司",
       "marketTitle": "27",
-      "lastCheckedAt": "2026-12-08T10:54:02+08:00",
+      "lastCheckedAt": "2026-12-08T16:34:33+08:00",
       "lastStatus": "pending",
       "lastMessage": "查無相符資料",
       "revenue": {
@@ -937,7 +988,7 @@
         "sourceApi": "https://mops.twse.com.tw/mops/api/t05st10_ifrs",
         "targetYymm": "11511",
         "targetLabel": "2026 年 11 月",
-        "checkedAt": "2026-12-08T10:54:02+08:00",
+        "checkedAt": "2026-12-08T16:34:33+08:00",
         "officialDatetime": null,
         "message": "查無相符資料",
         "status": "pending",
@@ -951,7 +1002,7 @@
       "name": "銘旺科",
       "legalName": "銘旺科技股份有限公司",
       "marketTitle": "26",
-      "lastCheckedAt": "2026-12-08T10:54:02+08:00",
+      "lastCheckedAt": "2026-12-08T16:34:34+08:00",
       "lastStatus": "pending",
       "lastMessage": "查無相符資料",
       "revenue": {
@@ -960,7 +1011,7 @@
         "sourceApi": "https://mops.twse.com.tw/mops/api/t05st10_ifrs",
         "targetYymm": "11511",
         "targetLabel": "2026 年 11 月",
-        "checkedAt": "2026-12-08T10:54:02+08:00",
+        "checkedAt": "2026-12-08T16:34:34+08:00",
         "officialDatetime": null,
         "message": "查無相符資料",
         "status": "pending",
@@ -974,7 +1025,7 @@
       "name": "擎亞",
       "legalName": "擎亞電子股份有限公司",
       "marketTitle": "29",
-      "lastCheckedAt": "2026-12-08T10:54:02+08:00",
+      "lastCheckedAt": "2026-12-08T16:34:34+08:00",
       "lastStatus": "updated",
       "lastMessage": "查詢成功",
       "revenue": {
@@ -983,8 +1034,8 @@
         "sourceApi": "https://mops.twse.com.tw/mops/api/t05st10_ifrs",
         "targetYymm": "11511",
         "targetLabel": "2026 年 11 月",
-        "checkedAt": "2026-12-08T10:54:02+08:00",
-        "officialDatetime": "115/12/08 10:54:02",
+        "checkedAt": "2026-12-08T16:34:34+08:00",
+        "officialDatetime": "115/12/08 16:34:34",
         "message": "查詢成功",
         "status": "updated",
         "verified": true,
@@ -1051,7 +1102,7 @@
       "name": "豊漁",
       "legalName": "豊漁股份有限公司",
       "marketTitle": "16",
-      "lastCheckedAt": "2026-12-08T10:54:02+08:00",
+      "lastCheckedAt": "2026-12-08T16:34:34+08:00",
       "lastStatus": "pending",
       "lastMessage": "查無相符資料",
       "revenue": {
@@ -1060,7 +1111,7 @@
         "sourceApi": "https://mops.twse.com.tw/mops/api/t05st10_ifrs",
         "targetYymm": "11511",
         "targetLabel": "2026 年 11 月",
-        "checkedAt": "2026-12-08T10:54:02+08:00",
+        "checkedAt": "2026-12-08T16:34:34+08:00",
         "officialDatetime": null,
         "message": "查無相符資料",
         "status": "pending",
@@ -1074,7 +1125,7 @@
       "name": "振大環球",
       "legalName": "振大環球股份有限公司",
       "marketTitle": "04",
-      "lastCheckedAt": "2026-12-08T10:54:03+08:00",
+      "lastCheckedAt": "2026-12-08T16:34:35+08:00",
       "lastStatus": "updated",
       "lastMessage": "查詢成功",
       "revenue": {
@@ -1083,8 +1134,8 @@
         "sourceApi": "https://mops.twse.com.tw/mops/api/t05st10_ifrs",
         "targetYymm": "11511",
         "targetLabel": "2026 年 11 月",
-        "checkedAt": "2026-12-08T10:54:03+08:00",
-        "officialDatetime": "115/12/08 10:54:03",
+        "checkedAt": "2026-12-08T16:34:35+08:00",
+        "officialDatetime": "115/12/08 16:34:34",
         "message": "查詢成功",
         "status": "updated",
         "verified": true,
@@ -1151,7 +1202,7 @@
       "name": "佐茂",
       "legalName": "佐茂股份有限公司",
       "marketTitle": "25",
-      "lastCheckedAt": "2026-12-08T10:54:03+08:00",
+      "lastCheckedAt": "2026-12-08T16:34:39+08:00",
       "lastStatus": "pending",
       "lastMessage": "查無相符資料",
       "revenue": {
@@ -1160,7 +1211,7 @@
         "sourceApi": "https://mops.twse.com.tw/mops/api/t05st10_ifrs",
         "targetYymm": "11511",
         "targetLabel": "2026 年 11 月",
-        "checkedAt": "2026-12-08T10:54:03+08:00",
+        "checkedAt": "2026-12-08T16:34:39+08:00",
         "officialDatetime": null,
         "message": "查無相符資料",
         "status": "pending",
@@ -1174,7 +1225,7 @@
       "name": "台積電",
       "legalName": "台灣積體電路製造股份有限公司",
       "marketTitle": "24",
-      "lastCheckedAt": "2026-12-08T10:54:03+08:00",
+      "lastCheckedAt": "2026-12-08T16:34:39+08:00",
       "lastStatus": "pending",
       "lastMessage": "查無相符資料",
       "revenue": {
@@ -1183,7 +1234,7 @@
         "sourceApi": "https://mops.twse.com.tw/mops/api/t05st10_ifrs",
         "targetYymm": "11511",
         "targetLabel": "2026 年 11 月",
-        "checkedAt": "2026-12-08T10:54:03+08:00",
+        "checkedAt": "2026-12-08T16:34:39+08:00",
         "officialDatetime": null,
         "message": "查無相符資料",
         "status": "pending",
@@ -1197,7 +1248,7 @@
       "name": "凌航",
       "legalName": "凌航科技股份有限公司",
       "marketTitle": "24",
-      "lastCheckedAt": "2026-12-08T10:54:03+08:00",
+      "lastCheckedAt": "2026-12-08T16:34:39+08:00",
       "lastStatus": "pending",
       "lastMessage": "查無相符資料",
       "revenue": {
@@ -1206,7 +1257,7 @@
         "sourceApi": "https://mops.twse.com.tw/mops/api/t05st10_ifrs",
         "targetYymm": "11511",
         "targetLabel": "2026 年 11 月",
-        "checkedAt": "2026-12-08T10:54:03+08:00",
+        "checkedAt": "2026-12-08T16:34:39+08:00",
         "officialDatetime": null,
         "message": "查無相符資料",
         "status": "pending",
@@ -1220,7 +1271,7 @@
       "name": "至上",
       "legalName": "至上電子股份有限公司",
       "marketTitle": "29",
-      "lastCheckedAt": "2026-12-08T10:54:03+08:00",
+      "lastCheckedAt": "2026-12-08T16:34:39+08:00",
       "lastStatus": "updated",
       "lastMessage": "查詢成功",
       "revenue": {
@@ -1229,8 +1280,8 @@
         "sourceApi": "https://mops.twse.com.tw/mops/api/t05st10_ifrs",
         "targetYymm": "11511",
         "targetLabel": "2026 年 11 月",
-        "checkedAt": "2026-12-08T10:54:03+08:00",
-        "officialDatetime": "115/12/08 10:54:03",
+        "checkedAt": "2026-12-08T16:34:39+08:00",
+        "officialDatetime": "115/12/08 16:34:39",
         "message": "查詢成功",
         "status": "updated",
         "verified": true,
@@ -1300,9 +1351,9 @@
     "label": "2026 年 11 月"
   },
   "announcement": {
-    "generatedAt": "2026-12-08T10:54:03+08:00",
-    "headline": "尚未到今日16:00 11月月營收",
-    "newlyUpdatedCount": 12,
+    "generatedAt": "2026-12-08T16:34:39+08:00",
+    "headline": "截止今日16:00後 11月月營收",
+    "newlyUpdatedCount": 13,
     "newlyUpdatedNames": [
       "德微(3675)",
       "樺漢(6414)",
@@ -1312,6 +1363,7 @@
       "世紀鋼(9958)",
       "騰輝電子-KY(6672)",
       "中砂(1560)",
+      "藍新資訊(6938)",
       "樺緯物聯(7455)",
       "擎亞(8096)",
       "振大環球(4441)",
@@ -1367,8 +1419,13 @@
       },
       {
         "dateLabel": "12/8",
-        "names": [],
-        "count": 0
+        "names": [
+          "藍新資訊(6938)",
+          "樺緯物聯(7455)",
+          "擎亞(8096)",
+          "至上(8112)"
+        ],
+        "count": 4
       },
       {
         "dateLabel": "12/9",
@@ -1386,22 +1443,17 @@
         "count": 0
       }
     ],
-    "orphanedUpdatedCount": 3,
-    "orphanedUpdatedNames": [
-      "樺緯物聯(7455)",
-      "擎亞(8096)",
-      "至上(8112)"
-    ],
-    "pendingCount": 15,
+    "orphanedUpdatedCount": 0,
+    "orphanedUpdatedNames": [],
+    "pendingCount": 14,
     "pendingNames": [
-      "友威科(3580)",
+      "友威科",
       "耀登(3138)",
       "晶呈科技(4768)",
       "聖暉*(5536)",
       "桓鼎-KY(5543)",
       "朋億*(6613)",
       "聯純(6977)",
-      "藍新資訊(6938)",
       "華勝-KY(2248)",
       "達運光電(8045)",
       "銘旺科(2429)",
@@ -1420,7 +1472,11 @@
       "3675",
       "6414",
       "6416",
-      "9958"
+      "9958",
+      "6938",
+      "7455",
+      "8096",
+      "8112"
     ]
   },
   "schedule": {
@@ -1432,7 +1488,7 @@
     "localUrl": "",
     "networkUrls": []
   },
-  "updatedAt": "2026-12-08T10:54:03+08:00",
+  "updatedAt": "2026-12-08T16:34:39+08:00",
   "excelReport": {
     "available": false,
     "targetYymm": "11511",
