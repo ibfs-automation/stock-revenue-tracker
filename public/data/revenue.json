@@ -3,562 +3,2144 @@
   "stocks": [
     {
       "id": "友威科",
-      "code": "友威科",
+      "code": "3580",
       "name": "友威科",
-      "legalName": "",
-      "marketTitle": "",
-      "lastCheckedAt": "2026-12-11T12:58:25+08:00",
-      "lastStatus": "error",
-      "lastMessage": "Unexpected token '<', \"<html><hea\"... is not valid JSON",
+      "legalName": "友威科技股份有限公司",
+      "marketTitle": "31",
+      "lastCheckedAt": "2026-12-11T14:28:56+08:00",
+      "lastStatus": "updated",
+      "lastMessage": "查詢成功",
       "revenue": {
-        "status": "error",
-        "verified": false,
+        "sourceName": "公開資訊觀測站",
+        "sourceUrl": "https://mops.twse.com.tw/mops/#/web/t05st10_ifrs",
+        "sourceApi": "https://mops.twse.com.tw/mops/api/t05st10_ifrs",
         "targetYymm": "11511",
         "targetLabel": "2026 年 11 月",
-        "checkedAt": "2026-12-11T12:58:25+08:00",
-        "reason": "Unexpected token '<', \"<html><hea\"... is not valid JSON",
-        "sourceName": "公開資訊觀測站",
-        "sourceUrl": "https://mops.twse.com.tw/mops/#/web/t05st10_ifrs"
+        "checkedAt": "2026-12-11T14:28:56+08:00",
+        "officialDatetime": "115/12/11 14:28:56",
+        "message": "查詢成功",
+        "status": "updated",
+        "verified": true,
+        "reportedYymm": "11511",
+        "companyAbbreviation": "友威科",
+        "marketKindName": "上櫃公司",
+        "values": {
+          "本月": "46,472",
+          "去年同期": "28,742",
+          "增減金額": "17,730",
+          "本月增減金額": "17,730",
+          "增減百分比": "61.69",
+          "本月增減百分比": "61.69",
+          "本年累計": "436,540",
+          "去年累計": "395,275",
+          "累計增減金額": "41,265",
+          "累計增減百分比": "10.44",
+          "備註/營收變化原因說明": "主係本月濺鍍設備收入較去年同期增加所致"
+        },
+        "rawData": [
+          [
+            "本月",
+            "46,472"
+          ],
+          [
+            "去年同期",
+            "28,742"
+          ],
+          [
+            "增減金額",
+            "17,730"
+          ],
+          [
+            "增減百分比",
+            "61.69"
+          ],
+          [
+            "本年累計",
+            "436,540"
+          ],
+          [
+            "去年累計",
+            "395,275"
+          ],
+          [
+            "增減金額",
+            "41,265"
+          ],
+          [
+            "增減百分比",
+            "10.44"
+          ],
+          [
+            "備註/營收變化原因說明",
+            "主係本月濺鍍設備收入較去年同期增加所致"
+          ]
+        ],
+        "note": " 1.各項增減百分比資訊，如數值逾越999999.99或分母為零（無法計算），則以999999.99表示。\n 2.合併營業收入係將母子公司及各子公司間重複營收部分消除後所得數字。\n 3.自民國95年1月起,金融業之各項營業收入係以淨額申報，其營業收入淨額係指「淨收益」。\n 4.上市櫃公司、興櫃公司、及金管會主管之金融業自民國102年起適用IFRSs；非上市上櫃興櫃之公發公司(含金控子公司為公發公司之非金融業、投控子公司為公發公司者)，自民國104年起適用IFRSs。配合IFRSs實施，營業收入係以合併營業收入申報；無子公司者，則以個別營業收入申報；自願提前適用IFRSs者亦同。\n 5.自民國102年1月起，配合IFRSs實施，金控業之營業收入係以淨額申報，其營業收入淨額係指「淨收益」。\n 6.上市櫃及興櫃公司，本月營收或本年累計營收較去年同期增減變動達50％以上者，需於備註欄位說明增減變動原因。\n"
       }
     },
     {
       "id": "德微",
-      "code": "德微",
+      "code": "3675",
       "name": "德微",
-      "legalName": "",
-      "marketTitle": "",
-      "lastCheckedAt": "2026-12-11T12:58:26+08:00",
-      "lastStatus": "error",
-      "lastMessage": "Unexpected token '<', \"<html><hea\"... is not valid JSON",
+      "legalName": "德微科技股份有限公司",
+      "marketTitle": "24",
+      "lastCheckedAt": "2026-12-11T14:28:57+08:00",
+      "lastStatus": "updated",
+      "lastMessage": "查詢成功",
       "revenue": {
-        "status": "error",
-        "verified": false,
+        "sourceName": "公開資訊觀測站",
+        "sourceUrl": "https://mops.twse.com.tw/mops/#/web/t05st10_ifrs",
+        "sourceApi": "https://mops.twse.com.tw/mops/api/t05st10_ifrs",
         "targetYymm": "11511",
         "targetLabel": "2026 年 11 月",
-        "checkedAt": "2026-12-11T12:58:26+08:00",
-        "reason": "Unexpected token '<', \"<html><hea\"... is not valid JSON",
-        "sourceName": "公開資訊觀測站",
-        "sourceUrl": "https://mops.twse.com.tw/mops/#/web/t05st10_ifrs"
+        "checkedAt": "2026-12-11T14:28:57+08:00",
+        "officialDatetime": "115/12/11 14:28:57",
+        "message": "查詢成功",
+        "status": "updated",
+        "verified": true,
+        "reportedYymm": "11511",
+        "companyAbbreviation": "德微",
+        "marketKindName": "上櫃公司",
+        "values": {
+          "本月": "337,824",
+          "去年同期": "230,207",
+          "增減金額": "107,617",
+          "本月增減金額": "107,617",
+          "增減百分比": "46.75",
+          "本月增減百分比": "46.75",
+          "本年累計": "3,050,092",
+          "去年累計": "2,417,224",
+          "累計增減金額": "632,868",
+          "累計增減百分比": "26.18",
+          "備註/營收變化原因說明": ""
+        },
+        "rawData": [
+          [
+            "本月",
+            "337,824"
+          ],
+          [
+            "去年同期",
+            "230,207"
+          ],
+          [
+            "增減金額",
+            "107,617"
+          ],
+          [
+            "增減百分比",
+            "46.75"
+          ],
+          [
+            "本年累計",
+            "3,050,092"
+          ],
+          [
+            "去年累計",
+            "2,417,224"
+          ],
+          [
+            "增減金額",
+            "632,868"
+          ],
+          [
+            "增減百分比",
+            "26.18"
+          ],
+          [
+            "備註/營收變化原因說明",
+            ""
+          ]
+        ],
+        "note": " 1.各項增減百分比資訊，如數值逾越999999.99或分母為零（無法計算），則以999999.99表示。\n 2.合併營業收入係將母子公司及各子公司間重複營收部分消除後所得數字。\n 3.自民國95年1月起,金融業之各項營業收入係以淨額申報，其營業收入淨額係指「淨收益」。\n 4.上市櫃公司、興櫃公司、及金管會主管之金融業自民國102年起適用IFRSs；非上市上櫃興櫃之公發公司(含金控子公司為公發公司之非金融業、投控子公司為公發公司者)，自民國104年起適用IFRSs。配合IFRSs實施，營業收入係以合併營業收入申報；無子公司者，則以個別營業收入申報；自願提前適用IFRSs者亦同。\n 5.自民國102年1月起，配合IFRSs實施，金控業之營業收入係以淨額申報，其營業收入淨額係指「淨收益」。\n 6.上市櫃及興櫃公司，本月營收或本年累計營收較去年同期增減變動達50％以上者，需於備註欄位說明增減變動原因。\n"
       }
     },
     {
       "id": "樺漢",
-      "code": "樺漢",
+      "code": "6414",
       "name": "樺漢",
-      "legalName": "",
-      "marketTitle": "",
-      "lastCheckedAt": "2026-12-11T12:58:27+08:00",
-      "lastStatus": "error",
-      "lastMessage": "Unexpected token '<', \"<html><hea\"... is not valid JSON",
+      "legalName": "樺漢科技股份有限公司",
+      "marketTitle": "25",
+      "lastCheckedAt": "2026-12-11T14:28:57+08:00",
+      "lastStatus": "updated",
+      "lastMessage": "查詢成功",
       "revenue": {
-        "status": "error",
-        "verified": false,
+        "sourceName": "公開資訊觀測站",
+        "sourceUrl": "https://mops.twse.com.tw/mops/#/web/t05st10_ifrs",
+        "sourceApi": "https://mops.twse.com.tw/mops/api/t05st10_ifrs",
         "targetYymm": "11511",
         "targetLabel": "2026 年 11 月",
-        "checkedAt": "2026-12-11T12:58:27+08:00",
-        "reason": "Unexpected token '<', \"<html><hea\"... is not valid JSON",
-        "sourceName": "公開資訊觀測站",
-        "sourceUrl": "https://mops.twse.com.tw/mops/#/web/t05st10_ifrs"
+        "checkedAt": "2026-12-11T14:28:57+08:00",
+        "officialDatetime": "115/12/11 14:28:57",
+        "message": "查詢成功",
+        "status": "updated",
+        "verified": true,
+        "reportedYymm": "11511",
+        "companyAbbreviation": "樺漢",
+        "marketKindName": "上市公司",
+        "values": {
+          "本月": "16,090,647",
+          "去年同期": "13,222,426",
+          "增減金額": "2,868,221",
+          "本月增減金額": "2,868,221",
+          "增減百分比": "21.69",
+          "本月增減百分比": "21.69",
+          "本年累計": "167,245,309",
+          "去年累計": "127,642,389",
+          "累計增減金額": "39,602,920",
+          "累計增減百分比": "31.03",
+          "備註/營收變化原因說明": ""
+        },
+        "rawData": [
+          [
+            "本月",
+            "16,090,647"
+          ],
+          [
+            "去年同期",
+            "13,222,426"
+          ],
+          [
+            "增減金額",
+            "2,868,221"
+          ],
+          [
+            "增減百分比",
+            "21.69"
+          ],
+          [
+            "本年累計",
+            "167,245,309"
+          ],
+          [
+            "去年累計",
+            "127,642,389"
+          ],
+          [
+            "增減金額",
+            "39,602,920"
+          ],
+          [
+            "增減百分比",
+            "31.03"
+          ],
+          [
+            "備註/營收變化原因說明",
+            ""
+          ]
+        ],
+        "note": " 1.各項增減百分比資訊，如數值逾越999999.99或分母為零（無法計算），則以999999.99表示。\n 2.合併營業收入係將母子公司及各子公司間重複營收部分消除後所得數字。\n 3.自民國95年1月起,金融業之各項營業收入係以淨額申報，其營業收入淨額係指「淨收益」。\n 4.上市櫃公司、興櫃公司、及金管會主管之金融業自民國102年起適用IFRSs；非上市上櫃興櫃之公發公司(含金控子公司為公發公司之非金融業、投控子公司為公發公司者)，自民國104年起適用IFRSs。配合IFRSs實施，營業收入係以合併營業收入申報；無子公司者，則以個別營業收入申報；自願提前適用IFRSs者亦同。\n 5.自民國102年1月起，配合IFRSs實施，金控業之營業收入係以淨額申報，其營業收入淨額係指「淨收益」。\n 6.上市櫃及興櫃公司，本月營收或本年累計營收較去年同期增減變動達50％以上者，需於備註欄位說明增減變動原因。\n"
       }
     },
     {
       "id": "瑞祺電通",
-      "code": "瑞祺電通",
+      "code": "6416",
       "name": "瑞祺電通",
-      "legalName": "",
-      "marketTitle": "",
-      "lastCheckedAt": "2026-12-11T12:58:28+08:00",
-      "lastStatus": "error",
-      "lastMessage": "Unexpected token '<', \"<html><hea\"... is not valid JSON",
+      "legalName": "瑞祺電通股份有限公司",
+      "marketTitle": "27",
+      "lastCheckedAt": "2026-12-11T14:28:57+08:00",
+      "lastStatus": "updated",
+      "lastMessage": "查詢成功",
       "revenue": {
-        "status": "error",
-        "verified": false,
+        "sourceName": "公開資訊觀測站",
+        "sourceUrl": "https://mops.twse.com.tw/mops/#/web/t05st10_ifrs",
+        "sourceApi": "https://mops.twse.com.tw/mops/api/t05st10_ifrs",
         "targetYymm": "11511",
         "targetLabel": "2026 年 11 月",
-        "checkedAt": "2026-12-11T12:58:28+08:00",
-        "reason": "Unexpected token '<', \"<html><hea\"... is not valid JSON",
-        "sourceName": "公開資訊觀測站",
-        "sourceUrl": "https://mops.twse.com.tw/mops/#/web/t05st10_ifrs"
+        "checkedAt": "2026-12-11T14:28:57+08:00",
+        "officialDatetime": "115/12/11 14:28:57",
+        "message": "查詢成功",
+        "status": "updated",
+        "verified": true,
+        "reportedYymm": "11511",
+        "companyAbbreviation": "瑞祺電通",
+        "marketKindName": "上市公司",
+        "values": {
+          "本月": "502,213",
+          "去年同期": "310,452",
+          "增減金額": "191,761",
+          "本月增減金額": "191,761",
+          "增減百分比": "61.77",
+          "本月增減百分比": "61.77",
+          "本年累計": "5,166,837",
+          "去年累計": "3,697,225",
+          "累計增減金額": "1,469,612",
+          "累計增減百分比": "39.75",
+          "備註/營收變化原因說明": "產線隨料齊迅速優化排程並加速交付，疊加亞太區新機種量產及歐美區專案持續放量，帶動 11月整體營收成長。"
+        },
+        "rawData": [
+          [
+            "本月",
+            "502,213"
+          ],
+          [
+            "去年同期",
+            "310,452"
+          ],
+          [
+            "增減金額",
+            "191,761"
+          ],
+          [
+            "增減百分比",
+            "61.77"
+          ],
+          [
+            "本年累計",
+            "5,166,837"
+          ],
+          [
+            "去年累計",
+            "3,697,225"
+          ],
+          [
+            "增減金額",
+            "1,469,612"
+          ],
+          [
+            "增減百分比",
+            "39.75"
+          ],
+          [
+            "備註/營收變化原因說明",
+            "產線隨料齊迅速優化排程並加速交付，疊加亞太區新機種量產及歐美區專案持續放量，帶動 11月整體營收成長。"
+          ]
+        ],
+        "note": " 1.各項增減百分比資訊，如數值逾越999999.99或分母為零（無法計算），則以999999.99表示。\n 2.合併營業收入係將母子公司及各子公司間重複營收部分消除後所得數字。\n 3.自民國95年1月起,金融業之各項營業收入係以淨額申報，其營業收入淨額係指「淨收益」。\n 4.上市櫃公司、興櫃公司、及金管會主管之金融業自民國102年起適用IFRSs；非上市上櫃興櫃之公發公司(含金控子公司為公發公司之非金融業、投控子公司為公發公司者)，自民國104年起適用IFRSs。配合IFRSs實施，營業收入係以合併營業收入申報；無子公司者，則以個別營業收入申報；自願提前適用IFRSs者亦同。\n 5.自民國102年1月起，配合IFRSs實施，金控業之營業收入係以淨額申報，其營業收入淨額係指「淨收益」。\n 6.上市櫃及興櫃公司，本月營收或本年累計營收較去年同期增減變動達50％以上者，需於備註欄位說明增減變動原因。\n"
       }
     },
     {
       "id": "昇貿",
-      "code": "昇貿",
+      "code": "3305",
       "name": "昇貿",
-      "legalName": "",
-      "marketTitle": "",
-      "lastCheckedAt": "2026-12-11T12:58:29+08:00",
-      "lastStatus": "error",
-      "lastMessage": "Unexpected token '<', \"<html><hea\"... is not valid JSON",
+      "legalName": "昇貿科技股份有限公司",
+      "marketTitle": "31",
+      "lastCheckedAt": "2026-12-11T14:28:57+08:00",
+      "lastStatus": "updated",
+      "lastMessage": "查詢成功",
       "revenue": {
-        "status": "error",
-        "verified": false,
+        "sourceName": "公開資訊觀測站",
+        "sourceUrl": "https://mops.twse.com.tw/mops/#/web/t05st10_ifrs",
+        "sourceApi": "https://mops.twse.com.tw/mops/api/t05st10_ifrs",
         "targetYymm": "11511",
         "targetLabel": "2026 年 11 月",
-        "checkedAt": "2026-12-11T12:58:29+08:00",
-        "reason": "Unexpected token '<', \"<html><hea\"... is not valid JSON",
-        "sourceName": "公開資訊觀測站",
-        "sourceUrl": "https://mops.twse.com.tw/mops/#/web/t05st10_ifrs"
+        "checkedAt": "2026-12-11T14:28:57+08:00",
+        "officialDatetime": "115/12/11 14:28:57",
+        "message": "查詢成功",
+        "status": "updated",
+        "verified": true,
+        "reportedYymm": "11511",
+        "companyAbbreviation": "昇貿",
+        "marketKindName": "上市公司",
+        "values": {
+          "本月": "1,261,050",
+          "去年同期": "908,688",
+          "增減金額": "352,362",
+          "本月增減金額": "352,362",
+          "增減百分比": "38.78",
+          "本月增減百分比": "38.78",
+          "本年累計": "14,826,223",
+          "去年累計": "9,447,783",
+          "累計增減金額": "5,378,440",
+          "累計增減百分比": "56.93",
+          "備註/營收變化原因說明": "原料價格上漲"
+        },
+        "rawData": [
+          [
+            "本月",
+            "1,261,050"
+          ],
+          [
+            "去年同期",
+            "908,688"
+          ],
+          [
+            "增減金額",
+            "352,362"
+          ],
+          [
+            "增減百分比",
+            "38.78"
+          ],
+          [
+            "本年累計",
+            "14,826,223"
+          ],
+          [
+            "去年累計",
+            "9,447,783"
+          ],
+          [
+            "增減金額",
+            "5,378,440"
+          ],
+          [
+            "增減百分比",
+            "56.93"
+          ],
+          [
+            "備註/營收變化原因說明",
+            "原料價格上漲"
+          ]
+        ],
+        "note": " 1.各項增減百分比資訊，如數值逾越999999.99或分母為零（無法計算），則以999999.99表示。\n 2.合併營業收入係將母子公司及各子公司間重複營收部分消除後所得數字。\n 3.自民國95年1月起,金融業之各項營業收入係以淨額申報，其營業收入淨額係指「淨收益」。\n 4.上市櫃公司、興櫃公司、及金管會主管之金融業自民國102年起適用IFRSs；非上市上櫃興櫃之公發公司(含金控子公司為公發公司之非金融業、投控子公司為公發公司者)，自民國104年起適用IFRSs。配合IFRSs實施，營業收入係以合併營業收入申報；無子公司者，則以個別營業收入申報；自願提前適用IFRSs者亦同。\n 5.自民國102年1月起，配合IFRSs實施，金控業之營業收入係以淨額申報，其營業收入淨額係指「淨收益」。\n 6.上市櫃及興櫃公司，本月營收或本年累計營收較去年同期增減變動達50％以上者，需於備註欄位說明增減變動原因。\n"
       }
     },
     {
       "id": "慶康科技",
-      "code": "慶康科技",
+      "code": "8098",
       "name": "慶康科技",
-      "legalName": "",
-      "marketTitle": "",
-      "lastCheckedAt": "2026-12-11T12:58:30+08:00",
-      "lastStatus": "error",
-      "lastMessage": "Unexpected token '<', \"<html><hea\"... is not valid JSON",
+      "legalName": "慶康科技股份有限公司",
+      "marketTitle": "24",
+      "lastCheckedAt": "2026-12-11T14:28:57+08:00",
+      "lastStatus": "updated",
+      "lastMessage": "查詢成功",
       "revenue": {
-        "status": "error",
-        "verified": false,
+        "sourceName": "公開資訊觀測站",
+        "sourceUrl": "https://mops.twse.com.tw/mops/#/web/t05st10_ifrs",
+        "sourceApi": "https://mops.twse.com.tw/mops/api/t05st10_ifrs",
         "targetYymm": "11511",
         "targetLabel": "2026 年 11 月",
-        "checkedAt": "2026-12-11T12:58:30+08:00",
-        "reason": "Unexpected token '<', \"<html><hea\"... is not valid JSON",
-        "sourceName": "公開資訊觀測站",
-        "sourceUrl": "https://mops.twse.com.tw/mops/#/web/t05st10_ifrs"
+        "checkedAt": "2026-12-11T14:28:57+08:00",
+        "officialDatetime": "115/12/11 14:28:57",
+        "message": "查詢成功",
+        "status": "updated",
+        "verified": true,
+        "reportedYymm": "11511",
+        "companyAbbreviation": "慶康科技",
+        "marketKindName": "興櫃公司",
+        "values": {
+          "本月": "62,478",
+          "去年同期": "48,390",
+          "增減金額": "14,088",
+          "本月增減金額": "14,088",
+          "增減百分比": "29.11",
+          "本月增減百分比": "29.11",
+          "本年累計": "751,128",
+          "去年累計": "555,057",
+          "累計增減金額": "196,071",
+          "累計增減百分比": "35.32",
+          "備註/營收變化原因說明": ""
+        },
+        "rawData": [
+          [
+            "本月",
+            "62,478"
+          ],
+          [
+            "去年同期",
+            "48,390"
+          ],
+          [
+            "增減金額",
+            "14,088"
+          ],
+          [
+            "增減百分比",
+            "29.11"
+          ],
+          [
+            "本年累計",
+            "751,128"
+          ],
+          [
+            "去年累計",
+            "555,057"
+          ],
+          [
+            "增減金額",
+            "196,071"
+          ],
+          [
+            "增減百分比",
+            "35.32"
+          ],
+          [
+            "備註/營收變化原因說明",
+            ""
+          ]
+        ],
+        "note": " 1.各項增減百分比資訊，如數值逾越999999.99或分母為零（無法計算），則以999999.99表示。\n 2.合併營業收入係將母子公司及各子公司間重複營收部分消除後所得數字。\n 3.自民國95年1月起,金融業之各項營業收入係以淨額申報，其營業收入淨額係指「淨收益」。\n 4.上市櫃公司、興櫃公司、及金管會主管之金融業自民國102年起適用IFRSs；非上市上櫃興櫃之公發公司(含金控子公司為公發公司之非金融業、投控子公司為公發公司者)，自民國104年起適用IFRSs。配合IFRSs實施，營業收入係以合併營業收入申報；無子公司者，則以個別營業收入申報；自願提前適用IFRSs者亦同。\n 5.自民國102年1月起，配合IFRSs實施，金控業之營業收入係以淨額申報，其營業收入淨額係指「淨收益」。\n 6.上市櫃及興櫃公司，本月營收或本年累計營收較去年同期增減變動達50％以上者，需於備註欄位說明增減變動原因。\n"
       }
     },
     {
       "id": "世紀鋼",
-      "code": "世紀鋼",
+      "code": "9958",
       "name": "世紀鋼",
-      "legalName": "",
-      "marketTitle": "",
-      "lastCheckedAt": "2026-12-11T12:58:30+08:00",
-      "lastStatus": "error",
-      "lastMessage": "Unexpected token '<', \"<html><hea\"... is not valid JSON",
+      "legalName": "世紀鋼鐵結構股份有限公司",
+      "marketTitle": "10",
+      "lastCheckedAt": "2026-12-11T14:28:58+08:00",
+      "lastStatus": "updated",
+      "lastMessage": "查詢成功",
       "revenue": {
-        "status": "error",
-        "verified": false,
+        "sourceName": "公開資訊觀測站",
+        "sourceUrl": "https://mops.twse.com.tw/mops/#/web/t05st10_ifrs",
+        "sourceApi": "https://mops.twse.com.tw/mops/api/t05st10_ifrs",
         "targetYymm": "11511",
         "targetLabel": "2026 年 11 月",
-        "checkedAt": "2026-12-11T12:58:30+08:00",
-        "reason": "Unexpected token '<', \"<html><hea\"... is not valid JSON",
-        "sourceName": "公開資訊觀測站",
-        "sourceUrl": "https://mops.twse.com.tw/mops/#/web/t05st10_ifrs"
+        "checkedAt": "2026-12-11T14:28:58+08:00",
+        "officialDatetime": "115/12/11 14:28:58",
+        "message": "查詢成功",
+        "status": "updated",
+        "verified": true,
+        "reportedYymm": "11511",
+        "companyAbbreviation": "世紀鋼",
+        "marketKindName": "上市公司",
+        "values": {
+          "本月": "1,689,149",
+          "去年同期": "1,152,612",
+          "增減金額": "536,537",
+          "本月增減金額": "536,537",
+          "增減百分比": "46.55",
+          "本月增減百分比": "46.55",
+          "本年累計": "19,196,752",
+          "去年累計": "13,206,717",
+          "累計增減金額": "5,990,035",
+          "累計增減百分比": "45.36",
+          "備註/營收變化原因說明": ""
+        },
+        "rawData": [
+          [
+            "本月",
+            "1,689,149"
+          ],
+          [
+            "去年同期",
+            "1,152,612"
+          ],
+          [
+            "增減金額",
+            "536,537"
+          ],
+          [
+            "增減百分比",
+            "46.55"
+          ],
+          [
+            "本年累計",
+            "19,196,752"
+          ],
+          [
+            "去年累計",
+            "13,206,717"
+          ],
+          [
+            "增減金額",
+            "5,990,035"
+          ],
+          [
+            "增減百分比",
+            "45.36"
+          ],
+          [
+            "備註/營收變化原因說明",
+            ""
+          ]
+        ],
+        "note": " 1.各項增減百分比資訊，如數值逾越999999.99或分母為零（無法計算），則以999999.99表示。\n 2.合併營業收入係將母子公司及各子公司間重複營收部分消除後所得數字。\n 3.自民國95年1月起,金融業之各項營業收入係以淨額申報，其營業收入淨額係指「淨收益」。\n 4.上市櫃公司、興櫃公司、及金管會主管之金融業自民國102年起適用IFRSs；非上市上櫃興櫃之公發公司(含金控子公司為公發公司之非金融業、投控子公司為公發公司者)，自民國104年起適用IFRSs。配合IFRSs實施，營業收入係以合併營業收入申報；無子公司者，則以個別營業收入申報；自願提前適用IFRSs者亦同。\n 5.自民國102年1月起，配合IFRSs實施，金控業之營業收入係以淨額申報，其營業收入淨額係指「淨收益」。\n 6.上市櫃及興櫃公司，本月營收或本年累計營收較去年同期增減變動達50％以上者，需於備註欄位說明增減變動原因。\n"
       }
     },
     {
       "id": "騰輝電子-KY",
-      "code": "騰輝電子-KY",
+      "code": "6672",
       "name": "騰輝電子-KY",
-      "legalName": "",
-      "marketTitle": "",
-      "lastCheckedAt": "2026-12-11T12:58:31+08:00",
-      "lastStatus": "error",
-      "lastMessage": "Unexpected token '<', \"<html><hea\"... is not valid JSON",
+      "legalName": "騰輝電子國際集團股份有限公司",
+      "marketTitle": "28",
+      "lastCheckedAt": "2026-12-11T14:28:58+08:00",
+      "lastStatus": "updated",
+      "lastMessage": "查詢成功",
       "revenue": {
-        "status": "error",
-        "verified": false,
+        "sourceName": "公開資訊觀測站",
+        "sourceUrl": "https://mops.twse.com.tw/mops/#/web/t05st10_ifrs",
+        "sourceApi": "https://mops.twse.com.tw/mops/api/t05st10_ifrs",
         "targetYymm": "11511",
         "targetLabel": "2026 年 11 月",
-        "checkedAt": "2026-12-11T12:58:31+08:00",
-        "reason": "Unexpected token '<', \"<html><hea\"... is not valid JSON",
-        "sourceName": "公開資訊觀測站",
-        "sourceUrl": "https://mops.twse.com.tw/mops/#/web/t05st10_ifrs"
+        "checkedAt": "2026-12-11T14:28:58+08:00",
+        "officialDatetime": "115/12/11 14:28:58",
+        "message": "查詢成功",
+        "status": "updated",
+        "verified": true,
+        "reportedYymm": "11511",
+        "companyAbbreviation": "騰輝電子-KY",
+        "marketKindName": "上市公司",
+        "values": {
+          "本月": "1,289,447",
+          "去年同期": "357,953",
+          "增減金額": "931,494",
+          "本月增減金額": "931,494",
+          "增減百分比": "260.23",
+          "本月增減百分比": "260.23",
+          "本年累計": "7,813,904",
+          "去年累計": "3,877,463",
+          "累計增減金額": "3,936,441",
+          "累計增減百分比": "101.52",
+          "本月換算匯率": "─",
+          "本年累計換算匯率": "─",
+          "備註": "產品組合優化及漲價效應"
+        },
+        "rawData": [
+          [
+            "本月",
+            "1,289,447",
+            "1,289,447.00"
+          ],
+          [
+            "去年同期",
+            "357,953",
+            "357,953.00"
+          ],
+          [
+            "增減金額",
+            "931,494",
+            "931,494.00"
+          ],
+          [
+            "增減百分比",
+            "260.23",
+            "260.23"
+          ],
+          [
+            "本年累計",
+            "7,813,904",
+            "7,813,904.00"
+          ],
+          [
+            "去年累計",
+            "3,877,463",
+            "3,877,463.00"
+          ],
+          [
+            "增減金額",
+            "3,936,441",
+            "3,936,441.00"
+          ],
+          [
+            "增減百分比",
+            "101.52",
+            "101.52"
+          ],
+          [
+            "本月換算匯率",
+            "─",
+            "1.0000"
+          ],
+          [
+            "本年累計換算匯率",
+            "─",
+            "1.0000"
+          ],
+          [
+            "備註",
+            "產品組合優化及漲價效應",
+            ""
+          ]
+        ],
+        "note": " 註1: 本月新台幣營業收入淨額＝本月功能性貨幣營業收入淨額×本月換算匯率\n 註2: 本年新台幣累計營業收入淨額＝本年功能性貨幣累計營業收入淨額×本年累計換算匯率\n"
       }
     },
     {
       "id": "中砂",
-      "code": "中砂",
+      "code": "1560",
       "name": "中砂",
-      "legalName": "",
-      "marketTitle": "",
-      "lastCheckedAt": "2026-12-11T12:58:32+08:00",
-      "lastStatus": "error",
-      "lastMessage": "Unexpected token '<', \"<html><hea\"... is not valid JSON",
+      "legalName": "中國砂輪企業股份有限公司",
+      "marketTitle": "05",
+      "lastCheckedAt": "2026-12-11T14:28:58+08:00",
+      "lastStatus": "updated",
+      "lastMessage": "查詢成功",
       "revenue": {
-        "status": "error",
-        "verified": false,
+        "sourceName": "公開資訊觀測站",
+        "sourceUrl": "https://mops.twse.com.tw/mops/#/web/t05st10_ifrs",
+        "sourceApi": "https://mops.twse.com.tw/mops/api/t05st10_ifrs",
         "targetYymm": "11511",
         "targetLabel": "2026 年 11 月",
-        "checkedAt": "2026-12-11T12:58:32+08:00",
-        "reason": "Unexpected token '<', \"<html><hea\"... is not valid JSON",
-        "sourceName": "公開資訊觀測站",
-        "sourceUrl": "https://mops.twse.com.tw/mops/#/web/t05st10_ifrs"
+        "checkedAt": "2026-12-11T14:28:58+08:00",
+        "officialDatetime": "115/12/11 14:28:58",
+        "message": "查詢成功",
+        "status": "updated",
+        "verified": true,
+        "reportedYymm": "11511",
+        "companyAbbreviation": "中砂",
+        "marketKindName": "上市公司",
+        "values": {
+          "本月": "949,910",
+          "去年同期": "726,848",
+          "增減金額": "223,062",
+          "本月增減金額": "223,062",
+          "增減百分比": "30.69",
+          "本月增減百分比": "30.69",
+          "本年累計": "9,357,191",
+          "去年累計": "7,413,876",
+          "累計增減金額": "1,943,315",
+          "累計增減百分比": "26.21",
+          "備註/營收變化原因說明": ""
+        },
+        "rawData": [
+          [
+            "本月",
+            "949,910"
+          ],
+          [
+            "去年同期",
+            "726,848"
+          ],
+          [
+            "增減金額",
+            "223,062"
+          ],
+          [
+            "增減百分比",
+            "30.69"
+          ],
+          [
+            "本年累計",
+            "9,357,191"
+          ],
+          [
+            "去年累計",
+            "7,413,876"
+          ],
+          [
+            "增減金額",
+            "1,943,315"
+          ],
+          [
+            "增減百分比",
+            "26.21"
+          ],
+          [
+            "備註/營收變化原因說明",
+            ""
+          ]
+        ],
+        "note": " 1.各項增減百分比資訊，如數值逾越999999.99或分母為零（無法計算），則以999999.99表示。\n 2.合併營業收入係將母子公司及各子公司間重複營收部分消除後所得數字。\n 3.自民國95年1月起,金融業之各項營業收入係以淨額申報，其營業收入淨額係指「淨收益」。\n 4.上市櫃公司、興櫃公司、及金管會主管之金融業自民國102年起適用IFRSs；非上市上櫃興櫃之公發公司(含金控子公司為公發公司之非金融業、投控子公司為公發公司者)，自民國104年起適用IFRSs。配合IFRSs實施，營業收入係以合併營業收入申報；無子公司者，則以個別營業收入申報；自願提前適用IFRSs者亦同。\n 5.自民國102年1月起，配合IFRSs實施，金控業之營業收入係以淨額申報，其營業收入淨額係指「淨收益」。\n 6.上市櫃及興櫃公司，本月營收或本年累計營收較去年同期增減變動達50％以上者，需於備註欄位說明增減變動原因。\n"
       }
     },
     {
       "id": "耀登",
-      "code": "耀登",
+      "code": "3138",
       "name": "耀登",
-      "legalName": "",
-      "marketTitle": "",
-      "lastCheckedAt": "2026-12-11T12:58:32+08:00",
-      "lastStatus": "error",
-      "lastMessage": "Unexpected token '<', \"<html><hea\"... is not valid JSON",
+      "legalName": "耀登科技股份有限公司",
+      "marketTitle": "27",
+      "lastCheckedAt": "2026-12-11T14:28:58+08:00",
+      "lastStatus": "updated",
+      "lastMessage": "查詢成功",
       "revenue": {
-        "status": "error",
-        "verified": false,
+        "sourceName": "公開資訊觀測站",
+        "sourceUrl": "https://mops.twse.com.tw/mops/#/web/t05st10_ifrs",
+        "sourceApi": "https://mops.twse.com.tw/mops/api/t05st10_ifrs",
         "targetYymm": "11511",
         "targetLabel": "2026 年 11 月",
-        "checkedAt": "2026-12-11T12:58:32+08:00",
-        "reason": "Unexpected token '<', \"<html><hea\"... is not valid JSON",
-        "sourceName": "公開資訊觀測站",
-        "sourceUrl": "https://mops.twse.com.tw/mops/#/web/t05st10_ifrs"
-      }
-    },
-    {
-      "id": "材料*-KY",
-      "code": "材料*-KY",
-      "name": "材料*-KY",
-      "legalName": "",
-      "marketTitle": "",
-      "lastCheckedAt": "2026-12-11T12:58:33+08:00",
-      "lastStatus": "error",
-      "lastMessage": "Unexpected token '<', \"<html><hea\"... is not valid JSON",
-      "revenue": {
-        "status": "error",
-        "verified": false,
-        "targetYymm": "11511",
-        "targetLabel": "2026 年 11 月",
-        "checkedAt": "2026-12-11T12:58:33+08:00",
-        "reason": "Unexpected token '<', \"<html><hea\"... is not valid JSON",
-        "sourceName": "公開資訊觀測站",
-        "sourceUrl": "https://mops.twse.com.tw/mops/#/web/t05st10_ifrs"
+        "checkedAt": "2026-12-11T14:28:58+08:00",
+        "officialDatetime": "115/12/11 14:28:58",
+        "message": "查詢成功",
+        "status": "updated",
+        "verified": true,
+        "reportedYymm": "11511",
+        "companyAbbreviation": "耀登",
+        "marketKindName": "上市公司",
+        "values": {
+          "本月": "147,903",
+          "去年同期": "156,118",
+          "增減金額": "-8,215",
+          "本月增減金額": "-8,215",
+          "增減百分比": "-5.26",
+          "本月增減百分比": "-5.26",
+          "本年累計": "1,540,547",
+          "去年累計": "1,543,676",
+          "累計增減金額": "-3,129",
+          "累計增減百分比": "-0.20",
+          "備註/營收變化原因說明": ""
+        },
+        "rawData": [
+          [
+            "本月",
+            "147,903"
+          ],
+          [
+            "去年同期",
+            "156,118"
+          ],
+          [
+            "增減金額",
+            "-8,215"
+          ],
+          [
+            "增減百分比",
+            "-5.26"
+          ],
+          [
+            "本年累計",
+            "1,540,547"
+          ],
+          [
+            "去年累計",
+            "1,543,676"
+          ],
+          [
+            "增減金額",
+            "-3,129"
+          ],
+          [
+            "增減百分比",
+            "-0.20"
+          ],
+          [
+            "備註/營收變化原因說明",
+            ""
+          ]
+        ],
+        "note": " 1.各項增減百分比資訊，如數值逾越999999.99或分母為零（無法計算），則以999999.99表示。\n 2.合併營業收入係將母子公司及各子公司間重複營收部分消除後所得數字。\n 3.自民國95年1月起,金融業之各項營業收入係以淨額申報，其營業收入淨額係指「淨收益」。\n 4.上市櫃公司、興櫃公司、及金管會主管之金融業自民國102年起適用IFRSs；非上市上櫃興櫃之公發公司(含金控子公司為公發公司之非金融業、投控子公司為公發公司者)，自民國104年起適用IFRSs。配合IFRSs實施，營業收入係以合併營業收入申報；無子公司者，則以個別營業收入申報；自願提前適用IFRSs者亦同。\n 5.自民國102年1月起，配合IFRSs實施，金控業之營業收入係以淨額申報，其營業收入淨額係指「淨收益」。\n 6.上市櫃及興櫃公司，本月營收或本年累計營收較去年同期增減變動達50％以上者，需於備註欄位說明增減變動原因。\n"
       }
     },
     {
       "id": "晶呈科技",
-      "code": "晶呈科技",
+      "code": "4768",
       "name": "晶呈科技",
-      "legalName": "",
-      "marketTitle": "",
-      "lastCheckedAt": "2026-12-11T12:58:34+08:00",
-      "lastStatus": "error",
-      "lastMessage": "Unexpected token '<', \"<html><hea\"... is not valid JSON",
+      "legalName": "晶呈科技股份有限公司",
+      "marketTitle": "21",
+      "lastCheckedAt": "2026-12-11T14:28:58+08:00",
+      "lastStatus": "updated",
+      "lastMessage": "查詢成功",
       "revenue": {
-        "status": "error",
-        "verified": false,
+        "sourceName": "公開資訊觀測站",
+        "sourceUrl": "https://mops.twse.com.tw/mops/#/web/t05st10_ifrs",
+        "sourceApi": "https://mops.twse.com.tw/mops/api/t05st10_ifrs",
         "targetYymm": "11511",
         "targetLabel": "2026 年 11 月",
-        "checkedAt": "2026-12-11T12:58:34+08:00",
-        "reason": "Unexpected token '<', \"<html><hea\"... is not valid JSON",
-        "sourceName": "公開資訊觀測站",
-        "sourceUrl": "https://mops.twse.com.tw/mops/#/web/t05st10_ifrs"
+        "checkedAt": "2026-12-11T14:28:58+08:00",
+        "officialDatetime": "115/12/11 14:28:58",
+        "message": "查詢成功",
+        "status": "updated",
+        "verified": true,
+        "reportedYymm": "11511",
+        "companyAbbreviation": "晶呈科技",
+        "marketKindName": "上櫃公司",
+        "values": {
+          "本月": "174,766",
+          "去年同期": "204,713",
+          "增減金額": "-29,947",
+          "本月增減金額": "-29,947",
+          "增減百分比": "-14.63",
+          "本月增減百分比": "-14.63",
+          "本年累計": "1,503,829",
+          "去年累計": "945,877",
+          "累計增減金額": "557,952",
+          "累計增減百分比": "58.99",
+          "備註/營收變化原因說明": "本年累計營收較去年累計增加乃因客戶需求增加"
+        },
+        "rawData": [
+          [
+            "本月",
+            "174,766"
+          ],
+          [
+            "去年同期",
+            "204,713"
+          ],
+          [
+            "增減金額",
+            "-29,947"
+          ],
+          [
+            "增減百分比",
+            "-14.63"
+          ],
+          [
+            "本年累計",
+            "1,503,829"
+          ],
+          [
+            "去年累計",
+            "945,877"
+          ],
+          [
+            "增減金額",
+            "557,952"
+          ],
+          [
+            "增減百分比",
+            "58.99"
+          ],
+          [
+            "備註/營收變化原因說明",
+            "本年累計營收較去年累計增加乃因客戶需求增加"
+          ]
+        ],
+        "note": " 1.各項增減百分比資訊，如數值逾越999999.99或分母為零（無法計算），則以999999.99表示。\n 2.合併營業收入係將母子公司及各子公司間重複營收部分消除後所得數字。\n 3.自民國95年1月起,金融業之各項營業收入係以淨額申報，其營業收入淨額係指「淨收益」。\n 4.上市櫃公司、興櫃公司、及金管會主管之金融業自民國102年起適用IFRSs；非上市上櫃興櫃之公發公司(含金控子公司為公發公司之非金融業、投控子公司為公發公司者)，自民國104年起適用IFRSs。配合IFRSs實施，營業收入係以合併營業收入申報；無子公司者，則以個別營業收入申報；自願提前適用IFRSs者亦同。\n 5.自民國102年1月起，配合IFRSs實施，金控業之營業收入係以淨額申報，其營業收入淨額係指「淨收益」。\n 6.上市櫃及興櫃公司，本月營收或本年累計營收較去年同期增減變動達50％以上者，需於備註欄位說明增減變動原因。\n"
       }
     },
     {
       "id": "聖暉*",
-      "code": "聖暉*",
+      "code": "5536",
       "name": "聖暉*",
-      "legalName": "",
-      "marketTitle": "",
-      "lastCheckedAt": "2026-12-11T12:58:35+08:00",
-      "lastStatus": "error",
-      "lastMessage": "Unexpected token '<', \"<html><hea\"... is not valid JSON",
+      "legalName": "聖暉工程科技股份有限公司",
+      "marketTitle": "31",
+      "lastCheckedAt": "2026-12-11T14:28:58+08:00",
+      "lastStatus": "updated",
+      "lastMessage": "查詢成功",
       "revenue": {
-        "status": "error",
-        "verified": false,
+        "sourceName": "公開資訊觀測站",
+        "sourceUrl": "https://mops.twse.com.tw/mops/#/web/t05st10_ifrs",
+        "sourceApi": "https://mops.twse.com.tw/mops/api/t05st10_ifrs",
         "targetYymm": "11511",
         "targetLabel": "2026 年 11 月",
-        "checkedAt": "2026-12-11T12:58:35+08:00",
-        "reason": "Unexpected token '<', \"<html><hea\"... is not valid JSON",
-        "sourceName": "公開資訊觀測站",
-        "sourceUrl": "https://mops.twse.com.tw/mops/#/web/t05st10_ifrs"
+        "checkedAt": "2026-12-11T14:28:58+08:00",
+        "officialDatetime": "115/12/11 14:28:58",
+        "message": "查詢成功",
+        "status": "updated",
+        "verified": true,
+        "reportedYymm": "11511",
+        "companyAbbreviation": "聖暉*",
+        "marketKindName": "上櫃公司",
+        "values": {
+          "本月": "8,725,194",
+          "去年同期": "3,726,875",
+          "增減金額": "4,998,319",
+          "本月增減金額": "4,998,319",
+          "增減百分比": "134.12",
+          "本月增減百分比": "134.12",
+          "本年累計": "53,095,852",
+          "去年累計": "37,434,027",
+          "累計增減金額": "15,661,825",
+          "累計增減百分比": "41.84",
+          "備註/營收變化原因說明": "係因半導體業廠務工程與設備採購等資本支出增加，故使營收本期單月成長50%以上。"
+        },
+        "rawData": [
+          [
+            "本月",
+            "8,725,194"
+          ],
+          [
+            "去年同期",
+            "3,726,875"
+          ],
+          [
+            "增減金額",
+            "4,998,319"
+          ],
+          [
+            "增減百分比",
+            "134.12"
+          ],
+          [
+            "本年累計",
+            "53,095,852"
+          ],
+          [
+            "去年累計",
+            "37,434,027"
+          ],
+          [
+            "增減金額",
+            "15,661,825"
+          ],
+          [
+            "增減百分比",
+            "41.84"
+          ],
+          [
+            "備註/營收變化原因說明",
+            "係因半導體業廠務工程與設備採購等資本支出增加，故使營收本期單月成長50%以上。"
+          ]
+        ],
+        "note": " 1.各項增減百分比資訊，如數值逾越999999.99或分母為零（無法計算），則以999999.99表示。\n 2.合併營業收入係將母子公司及各子公司間重複營收部分消除後所得數字。\n 3.自民國95年1月起,金融業之各項營業收入係以淨額申報，其營業收入淨額係指「淨收益」。\n 4.上市櫃公司、興櫃公司、及金管會主管之金融業自民國102年起適用IFRSs；非上市上櫃興櫃之公發公司(含金控子公司為公發公司之非金融業、投控子公司為公發公司者)，自民國104年起適用IFRSs。配合IFRSs實施，營業收入係以合併營業收入申報；無子公司者，則以個別營業收入申報；自願提前適用IFRSs者亦同。\n 5.自民國102年1月起，配合IFRSs實施，金控業之營業收入係以淨額申報，其營業收入淨額係指「淨收益」。\n 6.上市櫃及興櫃公司，本月營收或本年累計營收較去年同期增減變動達50％以上者，需於備註欄位說明增減變動原因。\n"
       }
     },
     {
       "id": "桓鼎-KY",
-      "code": "桓鼎-KY",
+      "code": "5543",
       "name": "桓鼎-KY",
-      "legalName": "",
-      "marketTitle": "",
-      "lastCheckedAt": "2026-12-11T12:58:35+08:00",
-      "lastStatus": "error",
-      "lastMessage": "Unexpected token '<', \"<html><hea\"... is not valid JSON",
+      "legalName": "桓鼎股份有限公司",
+      "marketTitle": "14",
+      "lastCheckedAt": "2026-12-11T14:28:59+08:00",
+      "lastStatus": "updated",
+      "lastMessage": "查詢成功",
       "revenue": {
-        "status": "error",
-        "verified": false,
+        "sourceName": "公開資訊觀測站",
+        "sourceUrl": "https://mops.twse.com.tw/mops/#/web/t05st10_ifrs",
+        "sourceApi": "https://mops.twse.com.tw/mops/api/t05st10_ifrs",
         "targetYymm": "11511",
         "targetLabel": "2026 年 11 月",
-        "checkedAt": "2026-12-11T12:58:35+08:00",
-        "reason": "Unexpected token '<', \"<html><hea\"... is not valid JSON",
-        "sourceName": "公開資訊觀測站",
-        "sourceUrl": "https://mops.twse.com.tw/mops/#/web/t05st10_ifrs"
+        "checkedAt": "2026-12-11T14:28:59+08:00",
+        "officialDatetime": "115/12/11 14:28:58",
+        "message": "查詢成功",
+        "status": "updated",
+        "verified": true,
+        "reportedYymm": "11511",
+        "companyAbbreviation": "桓鼎-KY",
+        "marketKindName": "上櫃公司",
+        "values": {
+          "本月": "241,540",
+          "去年同期": "281,310",
+          "增減金額": "-39,770",
+          "本月增減金額": "-39,770",
+          "增減百分比": "-14.14",
+          "本月增減百分比": "-14.14",
+          "本年累計": "2,792,401",
+          "去年累計": "2,866,483",
+          "累計增減金額": "-74,082",
+          "累計增減百分比": "-2.58",
+          "本月換算匯率": "─",
+          "本年累計換算匯率": "─",
+          "備註": ""
+        },
+        "rawData": [
+          [
+            "本月",
+            "241,540",
+            "241,540.00"
+          ],
+          [
+            "去年同期",
+            "281,310",
+            "281,310.00"
+          ],
+          [
+            "增減金額",
+            "-39,770",
+            "-39,770.00"
+          ],
+          [
+            "增減百分比",
+            "-14.14",
+            "-14.14"
+          ],
+          [
+            "本年累計",
+            "2,792,401",
+            "2,792,401.00"
+          ],
+          [
+            "去年累計",
+            "2,866,483",
+            "2,866,483.00"
+          ],
+          [
+            "增減金額",
+            "-74,082",
+            "-74,082.00"
+          ],
+          [
+            "增減百分比",
+            "-2.58",
+            "-2.58"
+          ],
+          [
+            "本月換算匯率",
+            "─",
+            "1.0000"
+          ],
+          [
+            "本年累計換算匯率",
+            "─",
+            "1.0000"
+          ],
+          [
+            "備註",
+            "",
+            ""
+          ]
+        ],
+        "note": " 註1: 本月新台幣營業收入淨額＝本月功能性貨幣營業收入淨額×本月換算匯率\n 註2: 本年新台幣累計營業收入淨額＝本年功能性貨幣累計營業收入淨額×本年累計換算匯率\n"
       }
     },
     {
       "id": "朋億*",
-      "code": "朋億*",
+      "code": "6613",
       "name": "朋億*",
-      "legalName": "",
-      "marketTitle": "",
-      "lastCheckedAt": "2026-12-11T12:58:36+08:00",
-      "lastStatus": "error",
-      "lastMessage": "Unexpected token '<', \"<html><hea\"... is not valid JSON",
+      "legalName": "朋億股份有限公司",
+      "marketTitle": "31",
+      "lastCheckedAt": "2026-12-11T14:28:59+08:00",
+      "lastStatus": "updated",
+      "lastMessage": "查詢成功",
       "revenue": {
-        "status": "error",
-        "verified": false,
+        "sourceName": "公開資訊觀測站",
+        "sourceUrl": "https://mops.twse.com.tw/mops/#/web/t05st10_ifrs",
+        "sourceApi": "https://mops.twse.com.tw/mops/api/t05st10_ifrs",
         "targetYymm": "11511",
         "targetLabel": "2026 年 11 月",
-        "checkedAt": "2026-12-11T12:58:36+08:00",
-        "reason": "Unexpected token '<', \"<html><hea\"... is not valid JSON",
-        "sourceName": "公開資訊觀測站",
-        "sourceUrl": "https://mops.twse.com.tw/mops/#/web/t05st10_ifrs"
+        "checkedAt": "2026-12-11T14:28:59+08:00",
+        "officialDatetime": "115/12/11 14:28:59",
+        "message": "查詢成功",
+        "status": "updated",
+        "verified": true,
+        "reportedYymm": "11511",
+        "companyAbbreviation": "朋億*",
+        "marketKindName": "上櫃公司",
+        "values": {
+          "本月": "2,411,189",
+          "去年同期": "890,675",
+          "增減金額": "1,520,514",
+          "本月增減金額": "1,520,514",
+          "增減百分比": "170.71",
+          "本月增減百分比": "170.71",
+          "本年累計": "14,455,758",
+          "去年累計": "7,832,197",
+          "累計增減金額": "6,623,561",
+          "累計增減百分比": "84.57",
+          "備註/營收變化原因說明": "營收較去年同期增加主係半導體擴廠暢旺"
+        },
+        "rawData": [
+          [
+            "本月",
+            "2,411,189"
+          ],
+          [
+            "去年同期",
+            "890,675"
+          ],
+          [
+            "增減金額",
+            "1,520,514"
+          ],
+          [
+            "增減百分比",
+            "170.71"
+          ],
+          [
+            "本年累計",
+            "14,455,758"
+          ],
+          [
+            "去年累計",
+            "7,832,197"
+          ],
+          [
+            "增減金額",
+            "6,623,561"
+          ],
+          [
+            "增減百分比",
+            "84.57"
+          ],
+          [
+            "備註/營收變化原因說明",
+            "營收較去年同期增加主係半導體擴廠暢旺"
+          ]
+        ],
+        "note": " 1.各項增減百分比資訊，如數值逾越999999.99或分母為零（無法計算），則以999999.99表示。\n 2.合併營業收入係將母子公司及各子公司間重複營收部分消除後所得數字。\n 3.自民國95年1月起,金融業之各項營業收入係以淨額申報，其營業收入淨額係指「淨收益」。\n 4.上市櫃公司、興櫃公司、及金管會主管之金融業自民國102年起適用IFRSs；非上市上櫃興櫃之公發公司(含金控子公司為公發公司之非金融業、投控子公司為公發公司者)，自民國104年起適用IFRSs。配合IFRSs實施，營業收入係以合併營業收入申報；無子公司者，則以個別營業收入申報；自願提前適用IFRSs者亦同。\n 5.自民國102年1月起，配合IFRSs實施，金控業之營業收入係以淨額申報，其營業收入淨額係指「淨收益」。\n 6.上市櫃及興櫃公司，本月營收或本年累計營收較去年同期增減變動達50％以上者，需於備註欄位說明增減變動原因。\n"
       }
     },
     {
       "id": "聯純",
-      "code": "聯純",
+      "code": "6977",
       "name": "聯純",
-      "legalName": "",
-      "marketTitle": "",
-      "lastCheckedAt": "2026-12-11T12:58:36+08:00",
-      "lastStatus": "error",
-      "lastMessage": "Unexpected token '<', \"<html><hea\"... is not valid JSON",
+      "legalName": "聯純科技股份有限公司",
+      "marketTitle": "35",
+      "lastCheckedAt": "2026-12-11T14:28:59+08:00",
+      "lastStatus": "updated",
+      "lastMessage": "查詢成功",
       "revenue": {
-        "status": "error",
-        "verified": false,
+        "sourceName": "公開資訊觀測站",
+        "sourceUrl": "https://mops.twse.com.tw/mops/#/web/t05st10_ifrs",
+        "sourceApi": "https://mops.twse.com.tw/mops/api/t05st10_ifrs",
         "targetYymm": "11511",
         "targetLabel": "2026 年 11 月",
-        "checkedAt": "2026-12-11T12:58:36+08:00",
-        "reason": "Unexpected token '<', \"<html><hea\"... is not valid JSON",
-        "sourceName": "公開資訊觀測站",
-        "sourceUrl": "https://mops.twse.com.tw/mops/#/web/t05st10_ifrs"
+        "checkedAt": "2026-12-11T14:28:59+08:00",
+        "officialDatetime": "115/12/11 14:28:59",
+        "message": "查詢成功",
+        "status": "updated",
+        "verified": true,
+        "reportedYymm": "11511",
+        "companyAbbreviation": "聯純",
+        "marketKindName": "興櫃公司",
+        "values": {
+          "本月": "534,453",
+          "去年同期": "250,470",
+          "增減金額": "283,983",
+          "本月增減金額": "283,983",
+          "增減百分比": "113.38",
+          "本月增減百分比": "113.38",
+          "本年累計": "2,251,188",
+          "去年累計": "1,974,095",
+          "累計增減金額": "277,093",
+          "累計增減百分比": "14.04",
+          "備註/營收變化原因說明": "本月專案工程進度較去年同期增加"
+        },
+        "rawData": [
+          [
+            "本月",
+            "534,453"
+          ],
+          [
+            "去年同期",
+            "250,470"
+          ],
+          [
+            "增減金額",
+            "283,983"
+          ],
+          [
+            "增減百分比",
+            "113.38"
+          ],
+          [
+            "本年累計",
+            "2,251,188"
+          ],
+          [
+            "去年累計",
+            "1,974,095"
+          ],
+          [
+            "增減金額",
+            "277,093"
+          ],
+          [
+            "增減百分比",
+            "14.04"
+          ],
+          [
+            "備註/營收變化原因說明",
+            "本月專案工程進度較去年同期增加"
+          ]
+        ],
+        "note": " 1.各項增減百分比資訊，如數值逾越999999.99或分母為零（無法計算），則以999999.99表示。\n 2.合併營業收入係將母子公司及各子公司間重複營收部分消除後所得數字。\n 3.自民國95年1月起,金融業之各項營業收入係以淨額申報，其營業收入淨額係指「淨收益」。\n 4.上市櫃公司、興櫃公司、及金管會主管之金融業自民國102年起適用IFRSs；非上市上櫃興櫃之公發公司(含金控子公司為公發公司之非金融業、投控子公司為公發公司者)，自民國104年起適用IFRSs。配合IFRSs實施，營業收入係以合併營業收入申報；無子公司者，則以個別營業收入申報；自願提前適用IFRSs者亦同。\n 5.自民國102年1月起，配合IFRSs實施，金控業之營業收入係以淨額申報，其營業收入淨額係指「淨收益」。\n 6.上市櫃及興櫃公司，本月營收或本年累計營收較去年同期增減變動達50％以上者，需於備註欄位說明增減變動原因。\n"
       }
     },
     {
       "id": "藍新資訊",
-      "code": "藍新資訊",
+      "code": "6938",
       "name": "藍新資訊",
-      "legalName": "",
-      "marketTitle": "",
-      "lastCheckedAt": "2026-12-11T12:58:37+08:00",
-      "lastStatus": "error",
-      "lastMessage": "Unexpected token '<', \"<html><hea\"... is not valid JSON",
+      "legalName": "藍新資訊股份有限公司",
+      "marketTitle": "30",
+      "lastCheckedAt": "2026-12-11T14:28:59+08:00",
+      "lastStatus": "updated",
+      "lastMessage": "查詢成功",
       "revenue": {
-        "status": "error",
-        "verified": false,
+        "sourceName": "公開資訊觀測站",
+        "sourceUrl": "https://mops.twse.com.tw/mops/#/web/t05st10_ifrs",
+        "sourceApi": "https://mops.twse.com.tw/mops/api/t05st10_ifrs",
         "targetYymm": "11511",
         "targetLabel": "2026 年 11 月",
-        "checkedAt": "2026-12-11T12:58:37+08:00",
-        "reason": "Unexpected token '<', \"<html><hea\"... is not valid JSON",
-        "sourceName": "公開資訊觀測站",
-        "sourceUrl": "https://mops.twse.com.tw/mops/#/web/t05st10_ifrs"
+        "checkedAt": "2026-12-11T14:28:59+08:00",
+        "officialDatetime": "115/12/11 14:28:59",
+        "message": "查詢成功",
+        "status": "updated",
+        "verified": true,
+        "reportedYymm": "11511",
+        "companyAbbreviation": "藍新資訊",
+        "marketKindName": "上櫃公司",
+        "values": {
+          "本月": "88,876",
+          "去年同期": "62,680",
+          "增減金額": "26,196",
+          "本月增減金額": "26,196",
+          "增減百分比": "41.79",
+          "本月增減百分比": "41.79",
+          "本年累計": "665,967",
+          "去年累計": "505,160",
+          "累計增減金額": "160,807",
+          "累計增減百分比": "31.83",
+          "備註/營收變化原因說明": ""
+        },
+        "rawData": [
+          [
+            "本月",
+            "88,876"
+          ],
+          [
+            "去年同期",
+            "62,680"
+          ],
+          [
+            "增減金額",
+            "26,196"
+          ],
+          [
+            "增減百分比",
+            "41.79"
+          ],
+          [
+            "本年累計",
+            "665,967"
+          ],
+          [
+            "去年累計",
+            "505,160"
+          ],
+          [
+            "增減金額",
+            "160,807"
+          ],
+          [
+            "增減百分比",
+            "31.83"
+          ],
+          [
+            "備註/營收變化原因說明",
+            ""
+          ]
+        ],
+        "note": " 1.各項增減百分比資訊，如數值逾越999999.99或分母為零（無法計算），則以999999.99表示。\n 2.合併營業收入係將母子公司及各子公司間重複營收部分消除後所得數字。\n 3.自民國95年1月起,金融業之各項營業收入係以淨額申報，其營業收入淨額係指「淨收益」。\n 4.上市櫃公司、興櫃公司、及金管會主管之金融業自民國102年起適用IFRSs；非上市上櫃興櫃之公發公司(含金控子公司為公發公司之非金融業、投控子公司為公發公司者)，自民國104年起適用IFRSs。配合IFRSs實施，營業收入係以合併營業收入申報；無子公司者，則以個別營業收入申報；自願提前適用IFRSs者亦同。\n 5.自民國102年1月起，配合IFRSs實施，金控業之營業收入係以淨額申報，其營業收入淨額係指「淨收益」。\n 6.上市櫃及興櫃公司，本月營收或本年累計營收較去年同期增減變動達50％以上者，需於備註欄位說明增減變動原因。\n"
       }
     },
     {
       "id": "華勝-KY",
-      "code": "華勝-KY",
+      "code": "2248",
       "name": "華勝-KY",
-      "legalName": "",
-      "marketTitle": "",
-      "lastCheckedAt": "2026-12-11T12:58:38+08:00",
-      "lastStatus": "error",
-      "lastMessage": "Unexpected token '<', \"<html><hea\"... is not valid JSON",
+      "legalName": "華勝汽車電子股份有限公司",
+      "marketTitle": "12",
+      "lastCheckedAt": "2026-12-11T14:28:59+08:00",
+      "lastStatus": "updated",
+      "lastMessage": "查詢成功",
       "revenue": {
-        "status": "error",
-        "verified": false,
+        "sourceName": "公開資訊觀測站",
+        "sourceUrl": "https://mops.twse.com.tw/mops/#/web/t05st10_ifrs",
+        "sourceApi": "https://mops.twse.com.tw/mops/api/t05st10_ifrs",
         "targetYymm": "11511",
         "targetLabel": "2026 年 11 月",
-        "checkedAt": "2026-12-11T12:58:38+08:00",
-        "reason": "Unexpected token '<', \"<html><hea\"... is not valid JSON",
-        "sourceName": "公開資訊觀測站",
-        "sourceUrl": "https://mops.twse.com.tw/mops/#/web/t05st10_ifrs"
+        "checkedAt": "2026-12-11T14:28:59+08:00",
+        "officialDatetime": "115/12/11 14:28:59",
+        "message": "查詢成功",
+        "status": "updated",
+        "verified": true,
+        "reportedYymm": "11511",
+        "companyAbbreviation": "華勝-KY",
+        "marketKindName": "上市公司",
+        "values": {
+          "本月": "206,617",
+          "去年同期": "222,885",
+          "增減金額": "-16,268",
+          "本月增減金額": "-16,268",
+          "增減百分比": "-7.30",
+          "本月增減百分比": "-7.30",
+          "本年累計": "2,509,509",
+          "去年累計": "1,815,935",
+          "累計增減金額": "693,574",
+          "累計增減百分比": "38.19",
+          "本月換算匯率": "─",
+          "本年累計換算匯率": "─",
+          "備註": ""
+        },
+        "rawData": [
+          [
+            "本月",
+            "206,617",
+            "41,885.00"
+          ],
+          [
+            "去年同期",
+            "222,885",
+            "50,864.00"
+          ],
+          [
+            "增減金額",
+            "-16,268",
+            "-8,979.00"
+          ],
+          [
+            "增減百分比",
+            "-7.30",
+            "-17.65"
+          ],
+          [
+            "本年累計",
+            "2,509,509",
+            "535,144.00"
+          ],
+          [
+            "去年累計",
+            "1,815,935",
+            "420,660.00"
+          ],
+          [
+            "增減金額",
+            "693,574",
+            "114,484.00"
+          ],
+          [
+            "增減百分比",
+            "38.19",
+            "27.22"
+          ],
+          [
+            "本月換算匯率",
+            "─",
+            "4.9330"
+          ],
+          [
+            "本年累計換算匯率",
+            "─",
+            "4.6894"
+          ],
+          [
+            "備註",
+            "",
+            ""
+          ]
+        ],
+        "note": " 註1: 本月新台幣營業收入淨額＝本月功能性貨幣營業收入淨額×本月換算匯率\n 註2: 本年新台幣累計營業收入淨額＝本年功能性貨幣累計營業收入淨額×本年累計換算匯率\n"
       }
     },
     {
       "id": "樺緯物聯",
-      "code": "樺緯物聯",
+      "code": "7455",
       "name": "樺緯物聯",
-      "legalName": "",
-      "marketTitle": "",
-      "lastCheckedAt": "2026-12-11T12:58:39+08:00",
-      "lastStatus": "error",
-      "lastMessage": "Unexpected token '<', \"<html><hea\"... is not valid JSON",
+      "legalName": "樺緯物聯股份有限公司",
+      "marketTitle": "25",
+      "lastCheckedAt": "2026-12-11T14:28:59+08:00",
+      "lastStatus": "updated",
+      "lastMessage": "查詢成功",
       "revenue": {
-        "status": "error",
-        "verified": false,
+        "sourceName": "公開資訊觀測站",
+        "sourceUrl": "https://mops.twse.com.tw/mops/#/web/t05st10_ifrs",
+        "sourceApi": "https://mops.twse.com.tw/mops/api/t05st10_ifrs",
         "targetYymm": "11511",
         "targetLabel": "2026 年 11 月",
-        "checkedAt": "2026-12-11T12:58:39+08:00",
-        "reason": "Unexpected token '<', \"<html><hea\"... is not valid JSON",
-        "sourceName": "公開資訊觀測站",
-        "sourceUrl": "https://mops.twse.com.tw/mops/#/web/t05st10_ifrs"
+        "checkedAt": "2026-12-11T14:28:59+08:00",
+        "officialDatetime": "115/12/11 14:28:59",
+        "message": "查詢成功",
+        "status": "updated",
+        "verified": true,
+        "reportedYymm": "11511",
+        "companyAbbreviation": "樺緯物聯",
+        "marketKindName": "興櫃公司",
+        "values": {
+          "本月": "116,719",
+          "去年同期": "61,788",
+          "增減金額": "54,931",
+          "本月增減金額": "54,931",
+          "增減百分比": "88.90",
+          "本月增減百分比": "88.90",
+          "本年累計": "769,224",
+          "去年累計": "760,352",
+          "累計增減金額": "8,872",
+          "累計增減百分比": "1.17",
+          "備註/營收變化原因說明": "本月營收較去年同期增加超逾 50%，主要係先前因供應鏈瓶頸及交期調整而遞延之客戶訂單，於第四季集中安排出貨及入帳所致。"
+        },
+        "rawData": [
+          [
+            "本月",
+            "116,719"
+          ],
+          [
+            "去年同期",
+            "61,788"
+          ],
+          [
+            "增減金額",
+            "54,931"
+          ],
+          [
+            "增減百分比",
+            "88.90"
+          ],
+          [
+            "本年累計",
+            "769,224"
+          ],
+          [
+            "去年累計",
+            "760,352"
+          ],
+          [
+            "增減金額",
+            "8,872"
+          ],
+          [
+            "增減百分比",
+            "1.17"
+          ],
+          [
+            "備註/營收變化原因說明",
+            "本月營收較去年同期增加超逾 50%，主要係先前因供應鏈瓶頸及交期調整而遞延之客戶訂單，於第四季集中安排出貨及入帳所致。"
+          ]
+        ],
+        "note": " 1.各項增減百分比資訊，如數值逾越999999.99或分母為零（無法計算），則以999999.99表示。\n 2.合併營業收入係將母子公司及各子公司間重複營收部分消除後所得數字。\n 3.自民國95年1月起,金融業之各項營業收入係以淨額申報，其營業收入淨額係指「淨收益」。\n 4.上市櫃公司、興櫃公司、及金管會主管之金融業自民國102年起適用IFRSs；非上市上櫃興櫃之公發公司(含金控子公司為公發公司之非金融業、投控子公司為公發公司者)，自民國104年起適用IFRSs。配合IFRSs實施，營業收入係以合併營業收入申報；無子公司者，則以個別營業收入申報；自願提前適用IFRSs者亦同。\n 5.自民國102年1月起，配合IFRSs實施，金控業之營業收入係以淨額申報，其營業收入淨額係指「淨收益」。\n 6.上市櫃及興櫃公司，本月營收或本年累計營收較去年同期增減變動達50％以上者，需於備註欄位說明增減變動原因。\n"
       }
     },
     {
       "id": "達運光電",
-      "code": "達運光電",
+      "code": "8045",
       "name": "達運光電",
-      "legalName": "",
-      "marketTitle": "",
-      "lastCheckedAt": "2026-12-11T12:58:39+08:00",
-      "lastStatus": "error",
-      "lastMessage": "Unexpected token '<', \"<html><hea\"... is not valid JSON",
+      "legalName": "達運光電股份有限公司",
+      "marketTitle": "27",
+      "lastCheckedAt": "2026-12-11T14:29:00+08:00",
+      "lastStatus": "updated",
+      "lastMessage": "查詢成功",
       "revenue": {
-        "status": "error",
-        "verified": false,
+        "sourceName": "公開資訊觀測站",
+        "sourceUrl": "https://mops.twse.com.tw/mops/#/web/t05st10_ifrs",
+        "sourceApi": "https://mops.twse.com.tw/mops/api/t05st10_ifrs",
         "targetYymm": "11511",
         "targetLabel": "2026 年 11 月",
-        "checkedAt": "2026-12-11T12:58:39+08:00",
-        "reason": "Unexpected token '<', \"<html><hea\"... is not valid JSON",
-        "sourceName": "公開資訊觀測站",
-        "sourceUrl": "https://mops.twse.com.tw/mops/#/web/t05st10_ifrs"
+        "checkedAt": "2026-12-11T14:29:00+08:00",
+        "officialDatetime": "115/12/11 14:28:59",
+        "message": "查詢成功",
+        "status": "updated",
+        "verified": true,
+        "reportedYymm": "11511",
+        "companyAbbreviation": "達運光電",
+        "marketKindName": "上市公司",
+        "values": {
+          "本月": "156,754",
+          "去年同期": "48,123",
+          "增減金額": "108,631",
+          "本月增減金額": "108,631",
+          "增減百分比": "225.74",
+          "本月增減百分比": "225.74",
+          "本年累計": "1,587,573",
+          "去年累計": "1,104,582",
+          "累計增減金額": "482,991",
+          "累計增減百分比": "43.73",
+          "備註/營收變化原因說明": "產品品項增換"
+        },
+        "rawData": [
+          [
+            "本月",
+            "156,754"
+          ],
+          [
+            "去年同期",
+            "48,123"
+          ],
+          [
+            "增減金額",
+            "108,631"
+          ],
+          [
+            "增減百分比",
+            "225.74"
+          ],
+          [
+            "本年累計",
+            "1,587,573"
+          ],
+          [
+            "去年累計",
+            "1,104,582"
+          ],
+          [
+            "增減金額",
+            "482,991"
+          ],
+          [
+            "增減百分比",
+            "43.73"
+          ],
+          [
+            "備註/營收變化原因說明",
+            "產品品項增換"
+          ]
+        ],
+        "note": " 1.各項增減百分比資訊，如數值逾越999999.99或分母為零（無法計算），則以999999.99表示。\n 2.合併營業收入係將母子公司及各子公司間重複營收部分消除後所得數字。\n 3.自民國95年1月起,金融業之各項營業收入係以淨額申報，其營業收入淨額係指「淨收益」。\n 4.上市櫃公司、興櫃公司、及金管會主管之金融業自民國102年起適用IFRSs；非上市上櫃興櫃之公發公司(含金控子公司為公發公司之非金融業、投控子公司為公發公司者)，自民國104年起適用IFRSs。配合IFRSs實施，營業收入係以合併營業收入申報；無子公司者，則以個別營業收入申報；自願提前適用IFRSs者亦同。\n 5.自民國102年1月起，配合IFRSs實施，金控業之營業收入係以淨額申報，其營業收入淨額係指「淨收益」。\n 6.上市櫃及興櫃公司，本月營收或本年累計營收較去年同期增減變動達50％以上者，需於備註欄位說明增減變動原因。\n"
       }
     },
     {
       "id": "銘旺科",
-      "code": "銘旺科",
+      "code": "2429",
       "name": "銘旺科",
-      "legalName": "",
-      "marketTitle": "",
-      "lastCheckedAt": "2026-12-11T12:58:40+08:00",
-      "lastStatus": "error",
-      "lastMessage": "Unexpected token '<', \"<html><hea\"... is not valid JSON",
+      "legalName": "銘旺科技股份有限公司",
+      "marketTitle": "26",
+      "lastCheckedAt": "2026-12-11T14:29:00+08:00",
+      "lastStatus": "updated",
+      "lastMessage": "查詢成功",
       "revenue": {
-        "status": "error",
-        "verified": false,
+        "sourceName": "公開資訊觀測站",
+        "sourceUrl": "https://mops.twse.com.tw/mops/#/web/t05st10_ifrs",
+        "sourceApi": "https://mops.twse.com.tw/mops/api/t05st10_ifrs",
         "targetYymm": "11511",
         "targetLabel": "2026 年 11 月",
-        "checkedAt": "2026-12-11T12:58:40+08:00",
-        "reason": "Unexpected token '<', \"<html><hea\"... is not valid JSON",
-        "sourceName": "公開資訊觀測站",
-        "sourceUrl": "https://mops.twse.com.tw/mops/#/web/t05st10_ifrs"
+        "checkedAt": "2026-12-11T14:29:00+08:00",
+        "officialDatetime": "115/12/11 14:29:00",
+        "message": "查詢成功",
+        "status": "updated",
+        "verified": true,
+        "reportedYymm": "11511",
+        "companyAbbreviation": "銘旺科",
+        "marketKindName": "上市公司",
+        "values": {
+          "本月": "23,846",
+          "去年同期": "56,408",
+          "增減金額": "-32,562",
+          "本月增減金額": "-32,562",
+          "增減百分比": "-57.73",
+          "本月增減百分比": "-57.73",
+          "本年累計": "370,798",
+          "去年累計": "425,555",
+          "累計增減金額": "-54,757",
+          "累計增減百分比": "-12.87",
+          "備註/營收變化原因說明": "主因市場需求疲軟、客戶拉貨動能減弱影響。"
+        },
+        "rawData": [
+          [
+            "本月",
+            "23,846"
+          ],
+          [
+            "去年同期",
+            "56,408"
+          ],
+          [
+            "增減金額",
+            "-32,562"
+          ],
+          [
+            "增減百分比",
+            "-57.73"
+          ],
+          [
+            "本年累計",
+            "370,798"
+          ],
+          [
+            "去年累計",
+            "425,555"
+          ],
+          [
+            "增減金額",
+            "-54,757"
+          ],
+          [
+            "增減百分比",
+            "-12.87"
+          ],
+          [
+            "備註/營收變化原因說明",
+            "主因市場需求疲軟、客戶拉貨動能減弱影響。"
+          ]
+        ],
+        "note": " 1.各項增減百分比資訊，如數值逾越999999.99或分母為零（無法計算），則以999999.99表示。\n 2.合併營業收入係將母子公司及各子公司間重複營收部分消除後所得數字。\n 3.自民國95年1月起,金融業之各項營業收入係以淨額申報，其營業收入淨額係指「淨收益」。\n 4.上市櫃公司、興櫃公司、及金管會主管之金融業自民國102年起適用IFRSs；非上市上櫃興櫃之公發公司(含金控子公司為公發公司之非金融業、投控子公司為公發公司者)，自民國104年起適用IFRSs。配合IFRSs實施，營業收入係以合併營業收入申報；無子公司者，則以個別營業收入申報；自願提前適用IFRSs者亦同。\n 5.自民國102年1月起，配合IFRSs實施，金控業之營業收入係以淨額申報，其營業收入淨額係指「淨收益」。\n 6.上市櫃及興櫃公司，本月營收或本年累計營收較去年同期增減變動達50％以上者，需於備註欄位說明增減變動原因。\n"
       }
     },
     {
       "id": "擎亞",
-      "code": "擎亞",
+      "code": "8096",
       "name": "擎亞",
-      "legalName": "",
-      "marketTitle": "",
-      "lastCheckedAt": "2026-12-11T12:58:41+08:00",
-      "lastStatus": "error",
-      "lastMessage": "Unexpected token '<', \"<html><hea\"... is not valid JSON",
+      "legalName": "擎亞電子股份有限公司",
+      "marketTitle": "29",
+      "lastCheckedAt": "2026-12-11T14:29:00+08:00",
+      "lastStatus": "updated",
+      "lastMessage": "查詢成功",
       "revenue": {
-        "status": "error",
-        "verified": false,
+        "sourceName": "公開資訊觀測站",
+        "sourceUrl": "https://mops.twse.com.tw/mops/#/web/t05st10_ifrs",
+        "sourceApi": "https://mops.twse.com.tw/mops/api/t05st10_ifrs",
         "targetYymm": "11511",
         "targetLabel": "2026 年 11 月",
-        "checkedAt": "2026-12-11T12:58:41+08:00",
-        "reason": "Unexpected token '<', \"<html><hea\"... is not valid JSON",
-        "sourceName": "公開資訊觀測站",
-        "sourceUrl": "https://mops.twse.com.tw/mops/#/web/t05st10_ifrs"
+        "checkedAt": "2026-12-11T14:29:00+08:00",
+        "officialDatetime": "115/12/11 14:29:00",
+        "message": "查詢成功",
+        "status": "updated",
+        "verified": true,
+        "reportedYymm": "11511",
+        "companyAbbreviation": "擎亞",
+        "marketKindName": "上櫃公司",
+        "values": {
+          "本月": "7,009,083",
+          "去年同期": "2,389,418",
+          "增減金額": "4,619,665",
+          "本月增減金額": "4,619,665",
+          "增減百分比": "193.34",
+          "本月增減百分比": "193.34",
+          "本年累計": "71,752,340",
+          "去年累計": "31,460,757",
+          "累計增減金額": "40,291,583",
+          "累計增減百分比": "128.07",
+          "備註/營收變化原因說明": "因伺服器記憶體出貨量增加，致使營收較去年同期成長"
+        },
+        "rawData": [
+          [
+            "本月",
+            "7,009,083"
+          ],
+          [
+            "去年同期",
+            "2,389,418"
+          ],
+          [
+            "增減金額",
+            "4,619,665"
+          ],
+          [
+            "增減百分比",
+            "193.34"
+          ],
+          [
+            "本年累計",
+            "71,752,340"
+          ],
+          [
+            "去年累計",
+            "31,460,757"
+          ],
+          [
+            "增減金額",
+            "40,291,583"
+          ],
+          [
+            "增減百分比",
+            "128.07"
+          ],
+          [
+            "備註/營收變化原因說明",
+            "因伺服器記憶體出貨量增加，致使營收較去年同期成長"
+          ]
+        ],
+        "note": " 1.各項增減百分比資訊，如數值逾越999999.99或分母為零（無法計算），則以999999.99表示。\n 2.合併營業收入係將母子公司及各子公司間重複營收部分消除後所得數字。\n 3.自民國95年1月起,金融業之各項營業收入係以淨額申報，其營業收入淨額係指「淨收益」。\n 4.上市櫃公司、興櫃公司、及金管會主管之金融業自民國102年起適用IFRSs；非上市上櫃興櫃之公發公司(含金控子公司為公發公司之非金融業、投控子公司為公發公司者)，自民國104年起適用IFRSs。配合IFRSs實施，營業收入係以合併營業收入申報；無子公司者，則以個別營業收入申報；自願提前適用IFRSs者亦同。\n 5.自民國102年1月起，配合IFRSs實施，金控業之營業收入係以淨額申報，其營業收入淨額係指「淨收益」。\n 6.上市櫃及興櫃公司，本月營收或本年累計營收較去年同期增減變動達50％以上者，需於備註欄位說明增減變動原因。\n"
       }
     },
     {
       "id": "豊漁",
-      "code": "豊漁",
+      "code": "7847",
       "name": "豊漁",
-      "legalName": "",
-      "marketTitle": "",
-      "lastCheckedAt": "2026-12-11T12:58:41+08:00",
-      "lastStatus": "error",
-      "lastMessage": "Unexpected token '<', \"<html><hea\"... is not valid JSON",
+      "legalName": "豊漁股份有限公司",
+      "marketTitle": "16",
+      "lastCheckedAt": "2026-12-11T14:29:00+08:00",
+      "lastStatus": "updated",
+      "lastMessage": "查詢成功",
       "revenue": {
-        "status": "error",
-        "verified": false,
+        "sourceName": "公開資訊觀測站",
+        "sourceUrl": "https://mops.twse.com.tw/mops/#/web/t05st10_ifrs",
+        "sourceApi": "https://mops.twse.com.tw/mops/api/t05st10_ifrs",
         "targetYymm": "11511",
         "targetLabel": "2026 年 11 月",
-        "checkedAt": "2026-12-11T12:58:41+08:00",
-        "reason": "Unexpected token '<', \"<html><hea\"... is not valid JSON",
-        "sourceName": "公開資訊觀測站",
-        "sourceUrl": "https://mops.twse.com.tw/mops/#/web/t05st10_ifrs"
+        "checkedAt": "2026-12-11T14:29:00+08:00",
+        "officialDatetime": "115/12/11 14:29:00",
+        "message": "查詢成功",
+        "status": "updated",
+        "verified": true,
+        "reportedYymm": "11511",
+        "companyAbbreviation": "豊漁",
+        "marketKindName": "興櫃公司",
+        "values": {
+          "本月": "85,904",
+          "去年同期": "89,903",
+          "增減金額": "-3,999",
+          "本月增減金額": "-3,999",
+          "增減百分比": "-4.45",
+          "本月增減百分比": "-4.45",
+          "本年累計": "1,039,319",
+          "去年累計": "899,948",
+          "累計增減金額": "139,371",
+          "累計增減百分比": "15.49",
+          "備註/營收變化原因說明": ""
+        },
+        "rawData": [
+          [
+            "本月",
+            "85,904"
+          ],
+          [
+            "去年同期",
+            "89,903"
+          ],
+          [
+            "增減金額",
+            "-3,999"
+          ],
+          [
+            "增減百分比",
+            "-4.45"
+          ],
+          [
+            "本年累計",
+            "1,039,319"
+          ],
+          [
+            "去年累計",
+            "899,948"
+          ],
+          [
+            "增減金額",
+            "139,371"
+          ],
+          [
+            "增減百分比",
+            "15.49"
+          ],
+          [
+            "備註/營收變化原因說明",
+            ""
+          ]
+        ],
+        "note": " 1.各項增減百分比資訊，如數值逾越999999.99或分母為零（無法計算），則以999999.99表示。\n 2.合併營業收入係將母子公司及各子公司間重複營收部分消除後所得數字。\n 3.自民國95年1月起,金融業之各項營業收入係以淨額申報，其營業收入淨額係指「淨收益」。\n 4.上市櫃公司、興櫃公司、及金管會主管之金融業自民國102年起適用IFRSs；非上市上櫃興櫃之公發公司(含金控子公司為公發公司之非金融業、投控子公司為公發公司者)，自民國104年起適用IFRSs。配合IFRSs實施，營業收入係以合併營業收入申報；無子公司者，則以個別營業收入申報；自願提前適用IFRSs者亦同。\n 5.自民國102年1月起，配合IFRSs實施，金控業之營業收入係以淨額申報，其營業收入淨額係指「淨收益」。\n 6.上市櫃及興櫃公司，本月營收或本年累計營收較去年同期增減變動達50％以上者，需於備註欄位說明增減變動原因。\n"
       }
     },
     {
       "id": "振大環球",
-      "code": "振大環球",
+      "code": "4441",
       "name": "振大環球",
-      "legalName": "",
-      "marketTitle": "",
-      "lastCheckedAt": "2026-12-11T12:58:42+08:00",
-      "lastStatus": "error",
-      "lastMessage": "Unexpected token '<', \"<html><hea\"... is not valid JSON",
+      "legalName": "振大環球股份有限公司",
+      "marketTitle": "04",
+      "lastCheckedAt": "2026-12-11T14:29:00+08:00",
+      "lastStatus": "updated",
+      "lastMessage": "查詢成功",
       "revenue": {
-        "status": "error",
-        "verified": false,
+        "sourceName": "公開資訊觀測站",
+        "sourceUrl": "https://mops.twse.com.tw/mops/#/web/t05st10_ifrs",
+        "sourceApi": "https://mops.twse.com.tw/mops/api/t05st10_ifrs",
         "targetYymm": "11511",
         "targetLabel": "2026 年 11 月",
-        "checkedAt": "2026-12-11T12:58:42+08:00",
-        "reason": "Unexpected token '<', \"<html><hea\"... is not valid JSON",
-        "sourceName": "公開資訊觀測站",
-        "sourceUrl": "https://mops.twse.com.tw/mops/#/web/t05st10_ifrs"
+        "checkedAt": "2026-12-11T14:29:00+08:00",
+        "officialDatetime": "115/12/11 14:29:00",
+        "message": "查詢成功",
+        "status": "updated",
+        "verified": true,
+        "reportedYymm": "11511",
+        "companyAbbreviation": "振大環球",
+        "marketKindName": "上市公司",
+        "values": {
+          "本月": "395,750",
+          "去年同期": "470,790",
+          "增減金額": "-75,040",
+          "本月增減金額": "-75,040",
+          "增減百分比": "-15.94",
+          "本月增減百分比": "-15.94",
+          "本年累計": "7,232,853",
+          "去年累計": "6,796,627",
+          "累計增減金額": "436,226",
+          "累計增減百分比": "6.42",
+          "備註/營收變化原因說明": ""
+        },
+        "rawData": [
+          [
+            "本月",
+            "395,750"
+          ],
+          [
+            "去年同期",
+            "470,790"
+          ],
+          [
+            "增減金額",
+            "-75,040"
+          ],
+          [
+            "增減百分比",
+            "-15.94"
+          ],
+          [
+            "本年累計",
+            "7,232,853"
+          ],
+          [
+            "去年累計",
+            "6,796,627"
+          ],
+          [
+            "增減金額",
+            "436,226"
+          ],
+          [
+            "增減百分比",
+            "6.42"
+          ],
+          [
+            "備註/營收變化原因說明",
+            ""
+          ]
+        ],
+        "note": " 1.各項增減百分比資訊，如數值逾越999999.99或分母為零（無法計算），則以999999.99表示。\n 2.合併營業收入係將母子公司及各子公司間重複營收部分消除後所得數字。\n 3.自民國95年1月起,金融業之各項營業收入係以淨額申報，其營業收入淨額係指「淨收益」。\n 4.上市櫃公司、興櫃公司、及金管會主管之金融業自民國102年起適用IFRSs；非上市上櫃興櫃之公發公司(含金控子公司為公發公司之非金融業、投控子公司為公發公司者)，自民國104年起適用IFRSs。配合IFRSs實施，營業收入係以合併營業收入申報；無子公司者，則以個別營業收入申報；自願提前適用IFRSs者亦同。\n 5.自民國102年1月起，配合IFRSs實施，金控業之營業收入係以淨額申報，其營業收入淨額係指「淨收益」。\n 6.上市櫃及興櫃公司，本月營收或本年累計營收較去年同期增減變動達50％以上者，需於備註欄位說明增減變動原因。\n"
       }
     },
     {
       "id": "佐茂",
-      "code": "佐茂",
+      "code": "7854",
       "name": "佐茂",
-      "legalName": "",
-      "marketTitle": "",
-      "lastCheckedAt": "2026-12-11T12:58:43+08:00",
-      "lastStatus": "error",
-      "lastMessage": "Unexpected token '<', \"<html><hea\"... is not valid JSON",
+      "legalName": "佐茂股份有限公司",
+      "marketTitle": "25",
+      "lastCheckedAt": "2026-12-11T14:29:00+08:00",
+      "lastStatus": "updated",
+      "lastMessage": "查詢成功",
       "revenue": {
-        "status": "error",
-        "verified": false,
+        "sourceName": "公開資訊觀測站",
+        "sourceUrl": "https://mops.twse.com.tw/mops/#/web/t05st10_ifrs",
+        "sourceApi": "https://mops.twse.com.tw/mops/api/t05st10_ifrs",
         "targetYymm": "11511",
         "targetLabel": "2026 年 11 月",
-        "checkedAt": "2026-12-11T12:58:43+08:00",
-        "reason": "Unexpected token '<', \"<html><hea\"... is not valid JSON",
-        "sourceName": "公開資訊觀測站",
-        "sourceUrl": "https://mops.twse.com.tw/mops/#/web/t05st10_ifrs"
+        "checkedAt": "2026-12-11T14:29:00+08:00",
+        "officialDatetime": "115/12/11 14:29:00",
+        "message": "查詢成功",
+        "status": "updated",
+        "verified": true,
+        "reportedYymm": "11511",
+        "companyAbbreviation": "佐茂",
+        "marketKindName": "興櫃公司",
+        "values": {
+          "本月": "160,113",
+          "去年同期": "144,489",
+          "增減金額": "15,624",
+          "本月增減金額": "15,624",
+          "增減百分比": "10.81",
+          "本月增減百分比": "10.81",
+          "本年累計": "1,699,436",
+          "去年累計": "1,478,227",
+          "累計增減金額": "221,209",
+          "累計增減百分比": "14.96",
+          "備註/營收變化原因說明": ""
+        },
+        "rawData": [
+          [
+            "本月",
+            "160,113"
+          ],
+          [
+            "去年同期",
+            "144,489"
+          ],
+          [
+            "增減金額",
+            "15,624"
+          ],
+          [
+            "增減百分比",
+            "10.81"
+          ],
+          [
+            "本年累計",
+            "1,699,436"
+          ],
+          [
+            "去年累計",
+            "1,478,227"
+          ],
+          [
+            "增減金額",
+            "221,209"
+          ],
+          [
+            "增減百分比",
+            "14.96"
+          ],
+          [
+            "備註/營收變化原因說明",
+            ""
+          ]
+        ],
+        "note": " 1.各項增減百分比資訊，如數值逾越999999.99或分母為零（無法計算），則以999999.99表示。\n 2.合併營業收入係將母子公司及各子公司間重複營收部分消除後所得數字。\n 3.自民國95年1月起,金融業之各項營業收入係以淨額申報，其營業收入淨額係指「淨收益」。\n 4.上市櫃公司、興櫃公司、及金管會主管之金融業自民國102年起適用IFRSs；非上市上櫃興櫃之公發公司(含金控子公司為公發公司之非金融業、投控子公司為公發公司者)，自民國104年起適用IFRSs。配合IFRSs實施，營業收入係以合併營業收入申報；無子公司者，則以個別營業收入申報；自願提前適用IFRSs者亦同。\n 5.自民國102年1月起，配合IFRSs實施，金控業之營業收入係以淨額申報，其營業收入淨額係指「淨收益」。\n 6.上市櫃及興櫃公司，本月營收或本年累計營收較去年同期增減變動達50％以上者，需於備註欄位說明增減變動原因。\n"
       }
     },
     {
       "id": "2330",
       "code": "2330",
-      "name": "2330",
-      "legalName": "",
-      "marketTitle": "",
-      "lastCheckedAt": "2026-12-11T12:58:43+08:00",
-      "lastStatus": "error",
-      "lastMessage": "Unexpected token '<', \"<html><hea\"... is not valid JSON",
+      "name": "台積電",
+      "legalName": "台灣積體電路製造股份有限公司",
+      "marketTitle": "24",
+      "lastCheckedAt": "2026-12-11T14:29:01+08:00",
+      "lastStatus": "updated",
+      "lastMessage": "查詢成功",
       "revenue": {
-        "status": "error",
-        "verified": false,
+        "sourceName": "公開資訊觀測站",
+        "sourceUrl": "https://mops.twse.com.tw/mops/#/web/t05st10_ifrs",
+        "sourceApi": "https://mops.twse.com.tw/mops/api/t05st10_ifrs",
         "targetYymm": "11511",
         "targetLabel": "2026 年 11 月",
-        "checkedAt": "2026-12-11T12:58:43+08:00",
-        "reason": "Unexpected token '<', \"<html><hea\"... is not valid JSON",
-        "sourceName": "公開資訊觀測站",
-        "sourceUrl": "https://mops.twse.com.tw/mops/#/web/t05st10_ifrs"
+        "checkedAt": "2026-12-11T14:29:01+08:00",
+        "officialDatetime": "115/12/11 14:29:01",
+        "message": "查詢成功",
+        "status": "updated",
+        "verified": true,
+        "reportedYymm": "11511",
+        "companyAbbreviation": "台積電",
+        "marketKindName": "上市公司",
+        "values": {
+          "本月": "561,906,541",
+          "去年同期": "343,613,802",
+          "增減金額": "218,292,739",
+          "本月增減金額": "218,292,739",
+          "增減百分比": "63.53",
+          "本月增減百分比": "63.53",
+          "本年累計": "5,047,523,834",
+          "去年累計": "3,474,050,704",
+          "累計增減金額": "1,573,473,130",
+          "累計增減百分比": "45.29",
+          "備註/營收變化原因說明": "因先進製程產品需求增加所致。"
+        },
+        "rawData": [
+          [
+            "本月",
+            "561,906,541"
+          ],
+          [
+            "去年同期",
+            "343,613,802"
+          ],
+          [
+            "增減金額",
+            "218,292,739"
+          ],
+          [
+            "增減百分比",
+            "63.53"
+          ],
+          [
+            "本年累計",
+            "5,047,523,834"
+          ],
+          [
+            "去年累計",
+            "3,474,050,704"
+          ],
+          [
+            "增減金額",
+            "1,573,473,130"
+          ],
+          [
+            "增減百分比",
+            "45.29"
+          ],
+          [
+            "備註/營收變化原因說明",
+            "因先進製程產品需求增加所致。"
+          ]
+        ],
+        "note": " 1.各項增減百分比資訊，如數值逾越999999.99或分母為零（無法計算），則以999999.99表示。\n 2.合併營業收入係將母子公司及各子公司間重複營收部分消除後所得數字。\n 3.自民國95年1月起,金融業之各項營業收入係以淨額申報，其營業收入淨額係指「淨收益」。\n 4.上市櫃公司、興櫃公司、及金管會主管之金融業自民國102年起適用IFRSs；非上市上櫃興櫃之公發公司(含金控子公司為公發公司之非金融業、投控子公司為公發公司者)，自民國104年起適用IFRSs。配合IFRSs實施，營業收入係以合併營業收入申報；無子公司者，則以個別營業收入申報；自願提前適用IFRSs者亦同。\n 5.自民國102年1月起，配合IFRSs實施，金控業之營業收入係以淨額申報，其營業收入淨額係指「淨收益」。\n 6.上市櫃及興櫃公司，本月營收或本年累計營收較去年同期增減變動達50％以上者，需於備註欄位說明增減變動原因。\n"
       }
     },
     {
       "id": "3135",
       "code": "3135",
-      "name": "3135",
-      "legalName": "",
-      "marketTitle": "",
-      "lastCheckedAt": "2026-12-11T12:58:44+08:00",
-      "lastStatus": "error",
-      "lastMessage": "Unexpected token '<', \"<html><hea\"... is not valid JSON",
+      "name": "凌航",
+      "legalName": "凌航科技股份有限公司",
+      "marketTitle": "24",
+      "lastCheckedAt": "2026-12-11T14:29:01+08:00",
+      "lastStatus": "updated",
+      "lastMessage": "查詢成功",
       "revenue": {
-        "status": "error",
-        "verified": false,
+        "sourceName": "公開資訊觀測站",
+        "sourceUrl": "https://mops.twse.com.tw/mops/#/web/t05st10_ifrs",
+        "sourceApi": "https://mops.twse.com.tw/mops/api/t05st10_ifrs",
         "targetYymm": "11511",
         "targetLabel": "2026 年 11 月",
-        "checkedAt": "2026-12-11T12:58:44+08:00",
-        "reason": "Unexpected token '<', \"<html><hea\"... is not valid JSON",
-        "sourceName": "公開資訊觀測站",
-        "sourceUrl": "https://mops.twse.com.tw/mops/#/web/t05st10_ifrs"
+        "checkedAt": "2026-12-11T14:29:01+08:00",
+        "officialDatetime": "115/12/11 14:29:01",
+        "message": "查詢成功",
+        "status": "updated",
+        "verified": true,
+        "reportedYymm": "11511",
+        "companyAbbreviation": "凌航",
+        "marketKindName": "上市公司",
+        "values": {
+          "本月": "2,529,826",
+          "去年同期": "751,849",
+          "增減金額": "1,777,977",
+          "本月增減金額": "1,777,977",
+          "增減百分比": "236.48",
+          "本月增減百分比": "236.48",
+          "本年累計": "21,566,247",
+          "去年累計": "6,528,068",
+          "累計增減金額": "15,038,179",
+          "累計增減百分比": "230.36",
+          "備註/營收變化原因說明": "營收增加係因訂單增加所致。"
+        },
+        "rawData": [
+          [
+            "本月",
+            "2,529,826"
+          ],
+          [
+            "去年同期",
+            "751,849"
+          ],
+          [
+            "增減金額",
+            "1,777,977"
+          ],
+          [
+            "增減百分比",
+            "236.48"
+          ],
+          [
+            "本年累計",
+            "21,566,247"
+          ],
+          [
+            "去年累計",
+            "6,528,068"
+          ],
+          [
+            "增減金額",
+            "15,038,179"
+          ],
+          [
+            "增減百分比",
+            "230.36"
+          ],
+          [
+            "備註/營收變化原因說明",
+            "營收增加係因訂單增加所致。"
+          ]
+        ],
+        "note": " 1.各項增減百分比資訊，如數值逾越999999.99或分母為零（無法計算），則以999999.99表示。\n 2.合併營業收入係將母子公司及各子公司間重複營收部分消除後所得數字。\n 3.自民國95年1月起,金融業之各項營業收入係以淨額申報，其營業收入淨額係指「淨收益」。\n 4.上市櫃公司、興櫃公司、及金管會主管之金融業自民國102年起適用IFRSs；非上市上櫃興櫃之公發公司(含金控子公司為公發公司之非金融業、投控子公司為公發公司者)，自民國104年起適用IFRSs。配合IFRSs實施，營業收入係以合併營業收入申報；無子公司者，則以個別營業收入申報；自願提前適用IFRSs者亦同。\n 5.自民國102年1月起，配合IFRSs實施，金控業之營業收入係以淨額申報，其營業收入淨額係指「淨收益」。\n 6.上市櫃及興櫃公司，本月營收或本年累計營收較去年同期增減變動達50％以上者，需於備註欄位說明增減變動原因。\n"
       }
     },
     {
       "id": "8112",
       "code": "8112",
-      "name": "8112",
-      "legalName": "",
-      "marketTitle": "",
-      "lastCheckedAt": "2026-12-11T12:58:45+08:00",
-      "lastStatus": "error",
-      "lastMessage": "Unexpected token '<', \"<html><hea\"... is not valid JSON",
+      "name": "至上",
+      "legalName": "至上電子股份有限公司",
+      "marketTitle": "29",
+      "lastCheckedAt": "2026-12-11T14:29:01+08:00",
+      "lastStatus": "updated",
+      "lastMessage": "查詢成功",
       "revenue": {
-        "status": "error",
-        "verified": false,
+        "sourceName": "公開資訊觀測站",
+        "sourceUrl": "https://mops.twse.com.tw/mops/#/web/t05st10_ifrs",
+        "sourceApi": "https://mops.twse.com.tw/mops/api/t05st10_ifrs",
         "targetYymm": "11511",
         "targetLabel": "2026 年 11 月",
-        "checkedAt": "2026-12-11T12:58:45+08:00",
-        "reason": "Unexpected token '<', \"<html><hea\"... is not valid JSON",
-        "sourceName": "公開資訊觀測站",
-        "sourceUrl": "https://mops.twse.com.tw/mops/#/web/t05st10_ifrs"
+        "checkedAt": "2026-12-11T14:29:01+08:00",
+        "officialDatetime": "115/12/11 14:29:01",
+        "message": "查詢成功",
+        "status": "updated",
+        "verified": true,
+        "reportedYymm": "11511",
+        "companyAbbreviation": "至上",
+        "marketKindName": "上市公司",
+        "values": {
+          "本月": "36,860,293",
+          "去年同期": "25,366,908",
+          "增減金額": "11,493,385",
+          "本月增減金額": "11,493,385",
+          "增減百分比": "45.31",
+          "本月增減百分比": "45.31",
+          "本年累計": "535,039,899",
+          "去年累計": "199,225,979",
+          "累計增減金額": "335,813,920",
+          "累計增減百分比": "168.56",
+          "備註/營收變化原因說明": "營收大幅成長，主要係記憶體等零組件價格持續上漲，伺服器及手機客戶拉貨動能強勁所致。"
+        },
+        "rawData": [
+          [
+            "本月",
+            "36,860,293"
+          ],
+          [
+            "去年同期",
+            "25,366,908"
+          ],
+          [
+            "增減金額",
+            "11,493,385"
+          ],
+          [
+            "增減百分比",
+            "45.31"
+          ],
+          [
+            "本年累計",
+            "535,039,899"
+          ],
+          [
+            "去年累計",
+            "199,225,979"
+          ],
+          [
+            "增減金額",
+            "335,813,920"
+          ],
+          [
+            "增減百分比",
+            "168.56"
+          ],
+          [
+            "備註/營收變化原因說明",
+            "營收大幅成長，主要係記憶體等零組件價格持續上漲，伺服器及手機客戶拉貨動能強勁所致。"
+          ]
+        ],
+        "note": " 1.各項增減百分比資訊，如數值逾越999999.99或分母為零（無法計算），則以999999.99表示。\n 2.合併營業收入係將母子公司及各子公司間重複營收部分消除後所得數字。\n 3.自民國95年1月起,金融業之各項營業收入係以淨額申報，其營業收入淨額係指「淨收益」。\n 4.上市櫃公司、興櫃公司、及金管會主管之金融業自民國102年起適用IFRSs；非上市上櫃興櫃之公發公司(含金控子公司為公發公司之非金融業、投控子公司為公發公司者)，自民國104年起適用IFRSs。配合IFRSs實施，營業收入係以合併營業收入申報；無子公司者，則以個別營業收入申報；自願提前適用IFRSs者亦同。\n 5.自民國102年1月起，配合IFRSs實施，金控業之營業收入係以淨額申報，其營業收入淨額係指「淨收益」。\n 6.上市櫃及興櫃公司，本月營收或本年累計營收較去年同期增減變動達50％以上者，需於備註欄位說明增減變動原因。\n"
       }
     }
   ],
@@ -570,10 +2152,38 @@
     "label": "2026 年 11 月"
   },
   "announcement": {
-    "generatedAt": "2026-12-11T12:58:45+08:00",
+    "generatedAt": "2026-12-11T14:29:01+08:00",
     "headline": "尚未到今日16:00 11月月營收",
-    "newlyUpdatedCount": 0,
-    "newlyUpdatedNames": [],
+    "newlyUpdatedCount": 27,
+    "newlyUpdatedNames": [
+      "友威科(3580)",
+      "德微(3675)",
+      "樺漢(6414)",
+      "瑞祺電通(6416)",
+      "昇貿(3305)",
+      "慶康科技(8098)",
+      "世紀鋼(9958)",
+      "騰輝電子-KY(6672)",
+      "中砂(1560)",
+      "耀登(3138)",
+      "晶呈科技(4768)",
+      "聖暉*(5536)",
+      "桓鼎-KY(5543)",
+      "朋億*(6613)",
+      "聯純(6977)",
+      "藍新資訊(6938)",
+      "華勝-KY(2248)",
+      "樺緯物聯(7455)",
+      "達運光電(8045)",
+      "銘旺科(2429)",
+      "擎亞(8096)",
+      "豊漁(7847)",
+      "振大環球(4441)",
+      "佐茂(7854)",
+      "台積電(2330)",
+      "凌航(3135)",
+      "至上(8112)"
+    ],
     "dailyUpdates": [
       {
         "dateLabel": "12/1",
@@ -628,7 +2238,7 @@
           "藍新資訊(6938)",
           "樺緯物聯(7455)",
           "擎亞(8096)",
-          "8112"
+          "至上(8112)"
         ],
         "count": 4
       },
@@ -650,8 +2260,8 @@
           "達運光電(8045)",
           "銘旺科(2429)",
           "佐茂(7854)",
-          "2330",
-          "3135"
+          "台積電(2330)",
+          "凌航(3135)"
         ],
         "count": 9
       },
@@ -661,39 +2271,14 @@
         "count": 0
       }
     ],
-    "orphanedUpdatedCount": 0,
-    "orphanedUpdatedNames": [],
-    "pendingCount": 28,
-    "pendingNames": [
-      "友威科",
-      "德微",
-      "樺漢",
-      "瑞祺電通",
-      "昇貿",
-      "慶康科技",
-      "世紀鋼",
-      "騰輝電子-KY",
-      "中砂",
-      "耀登",
-      "材料*-KY",
-      "晶呈科技",
-      "聖暉*",
-      "桓鼎-KY",
-      "朋億*",
-      "聯純",
-      "藍新資訊",
-      "華勝-KY",
-      "樺緯物聯",
-      "達運光電",
-      "銘旺科",
-      "擎亞",
-      "豊漁",
-      "振大環球",
-      "佐茂",
-      "2330",
-      "3135",
-      "8112"
+    "orphanedUpdatedCount": 3,
+    "orphanedUpdatedNames": [
+      "耀登(3138)",
+      "桓鼎-KY(5543)",
+      "聯純(6977)"
     ],
+    "pendingCount": 0,
+    "pendingNames": [],
     "baselineTargetYymm": "11511",
     "baselineUpdatedCodes": [
       "6672",
@@ -708,7 +2293,6 @@
       "6938",
       "7455",
       "8096",
-      "8112",
       "6613",
       "7847",
       "3580",
@@ -718,6 +2302,7 @@
       "8045",
       "2429",
       "7854",
+      "8112",
       "2330",
       "3135"
     ]
@@ -731,7 +2316,7 @@
     "localUrl": "",
     "networkUrls": []
   },
-  "updatedAt": "2026-12-11T12:58:45+08:00",
+  "updatedAt": "2026-12-11T14:29:01+08:00",
   "excelReport": {
     "available": true,
     "targetYymm": "11511",
